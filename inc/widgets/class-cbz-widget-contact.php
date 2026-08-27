@@ -28,7 +28,7 @@ class CBZ_Widget_Contact extends CBZ_Widget_Base {
 
 	protected function register_controls() {
 		$this->start_controls_section( 'content', array( 'label' => __( 'Contact', 'crowned-by-zohbug-wp' ) ) );
-		$this->add_eyebrow_control( $this, 'eyebrow', __( 'We're Here to Help', 'crowned-by-zohbug-wp' ) );
+		$this->add_eyebrow_control( $this, 'eyebrow', __( 'We&rsquo;re Here to Help', 'crowned-by-zohbug-wp' ) );
 		$this->add_title_control( $this, 'title', __( 'Talk to a <em>Stylist</em>', 'crowned-by-zohbug-wp' ) );
 		$this->add_lede_control( $this, 'lede', __( 'We reply fast — usually within the hour on business days.', 'crowned-by-zohbug-wp' ) );
 
