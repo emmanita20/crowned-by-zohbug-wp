@@ -1,3 +1,2 @@
 
-# Packaged installable builds (rebuild from source)
-dist/*.zip
+# Packaged installable builds are committed to dist/ for direct download.
