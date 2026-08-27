@@ -1,0 +1,74 @@
+{
+  "$schema": "https://schemas.wp.org/wp/6.7/theme.json",
+  "version": 3,
+  "settings": {
+    "appearanceTools": true,
+    "layout": {
+      "contentSize": "800px",
+      "wideSize": "1280px"
+    },
+    "color": {
+      "palette": [
+        { "slug": "primary", "name": "Noir", "color": "#050505" },
+        { "slug": "burgundy", "name": "Burgundy", "color": "#200A0C" },
+        { "slug": "pink", "name": "Crowned Pink", "color": "#D70960" },
+        { "slug": "pink-deep", "name": "Deep Pink", "color": "#A8064A" },
+        { "slug": "gold", "name": "Royal Gold", "color": "#D6A84F" },
+        { "slug": "champagne", "name": "Champagne", "color": "#E2B264" },
+        { "slug": "cream", "name": "Cream", "color": "#FFF9F2" },
+        { "slug": "white", "name": "White", "color": "#FFFFFF" },
+        { "slug": "ink", "name": "Ink", "color": "#201014" }
+      ],
+      "gradients": [
+        {
+          "slug": "royal",
+          "name": "Royal Noir to Burgundy",
+          "gradient": "linear-gradient(135deg, #050505 0%, #200A0C 100%)"
+        }
+      ]
+    },
+    "typography": {
+      "fontFamilies": [
+        { "fontFamily": "'Playfair Display', Georgia, 'Times New Roman', serif", "slug": "heading", "name": "Playfair Display" },
+        { "fontFamily": "'Montserrat', 'Segoe UI', Helvetica, Arial, sans-serif", "slug": "body", "name": "Montserrat" },
+        { "fontFamily": "'Great Vibes', cursive", "slug": "script", "name": "Great Vibes" }
+      ],
+      "fontSizes": [
+        { "slug": "small", "name": "Small", "size": "0.875rem" },
+        { "slug": "medium", "name": "Medium", "size": "1.125rem" },
+        { "slug": "large", "name": "Large", "size": "2rem" },
+        { "slug": "x-large", "name": "Extra Large", "size": "2.85rem" }
+      ]
+    },
+    "spacing": {
+      "units": ["px", "rem", "em", "%", "vw"]
+    }
+  },
+  "styles": {
+    "color": {
+      "background": "#050505",
+      "text": "#FFFFFF"
+    },
+    "typography": {
+      "fontFamily": "'Montserrat', 'Segoe UI', Helvetica, Arial, sans-serif",
+      "fontSize": "1rem",
+      "lineHeight": "1.7"
+    },
+    "elements": {
+      "heading": {
+        "typography": {
+          "fontFamily": "'Playfair Display', Georgia, serif"
+        }
+      },
+      "link": {
+        "color": { "text": "#E2B264" }
+      },
+      "button": {
+        "color": {
+          "background": "#D70960",
+          "text": "#FFFFFF"
+        }
+      }
+    }
+  }
+}

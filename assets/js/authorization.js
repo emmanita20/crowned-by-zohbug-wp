@@ -9,6 +9,8 @@
  * ========================================================================== */
 "use strict";
 
+import { CONFIG } from "./config.js";
+
 export const PERMISSIONS = Object.freeze([
   "products.read", "products.create", "products.update", "products.delete",
   "orders.read", "orders.update",

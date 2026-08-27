@@ -39,19 +39,41 @@ function cbz_enqueue_styles() {
 		wp_enqueue_style( 'cbz-' . $handle, $base . $handle . '.css', array(), CBZ_THEME_VERSION );
 	}
 
+	// WordPress theme specifics (mobile nav, post cards, blocks, comments).
+	wp_enqueue_style( 'cbz-wordpress', $base . 'wordpress.css', array( 'cbz-base', 'cbz-layout' ), CBZ_THEME_VERSION );
+
 	// WooCommerce integration styles (theme-specific overrides).
-	wp_enqueue_style( 'cbz-woocommerce', $base . 'woocommerce.css', array( 'cbz-base', 'cbz-products' ), CBZ_THEME_VERSION );
+	wp_enqueue_style( 'cbz-woocommerce', $base . 'woocommerce.css', array( 'cbz-base', 'cbz-products', 'cbz-wordpress' ), CBZ_THEME_VERSION );
 
 	// Preload the hero image for a fast LCP on the front page.
 	if ( file_exists( CBZ_THEME_DIR . '/assets/images/editorial/hero.jpg' ) ) {
+		$hero_src = esc_url( cbz_asset( 'assets/images/editorial/hero.jpg' ) );
 		wp_enqueue_style( 'cbz-preload-hero', false );
-		$font_src = esc_url( cbz_asset( 'assets/fonts/Montserrat-400.woff2' ) );
-		$inline   = '@media (max-width:900px){ .hero__media{ display:none; } }'
-			. '@font-face{ font-family:"Montserrat"; font-weight:400; font-display:swap; src:url("'
-			. $font_src . '") format("woff2"); }';
+		$inline   = '@media (max-width:900px){ .hero__media{ display:none; } }';
+		// Server-side <link rel="preload"> for the LCP image.
+		add_action(
+			'wp_head',
+			function () use ( $hero_src ) {
+				printf(
+					'<link rel="preload" as="image" href="%s" fetchpriority="high">' . "\n",
+					esc_url( $hero_src )
+				);
+			},
+			1
+		);
 		wp_add_inline_style( 'cbz-preload-hero', $inline );
 	}
 }
+
+/**
+ * Admin styles are only needed inside the admin console, never on the front end.
+ */
+function cbz_enqueue_admin_styles() {
+	if ( ! is_admin() ) {
+		wp_dequeue_style( 'cbz-admin' );
+	}
+}
+add_action( 'wp_enqueue_scripts', 'cbz_enqueue_admin_styles', 25 );
 add_action( 'wp_enqueue_scripts', 'cbz_enqueue_styles', 20 );
 
 /**

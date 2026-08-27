@@ -1,0 +1,151 @@
+/* ==========================================================================
+   Crowned by Zohbug — WordPress theme specifics
+   Mobile nav drawer, post/journal cards, block editor + comment support.
+   (WooCommerce-specific overrides live in woocommerce.css.)
+   ========================================================================== */
+
+/* ── Mobile navigation drawer ───────────────────────────────────────────── */
+.mobile-nav {
+  position: fixed;
+  top: 0; left: 0; bottom: 0;
+  width: min(320px, 86vw);
+  background: var(--surface-1);
+  border-right: 1px solid var(--line-gold);
+  z-index: var(--z-drawer);
+  padding: 6rem 1.6rem 2rem;
+  transform: translateX(-102%);
+  transition: transform var(--transition-normal) var(--ease-out);
+  overflow-y: auto;
+  box-shadow: var(--shadow-lg);
+}
+.mobile-nav.is-open { transform: none; }
+.mobile-nav__list { list-style: none; padding: 0; margin: 0; display: grid; gap: .35rem; }
+.mobile-nav__list li { width: 100%; }
+.mobile-nav__list a {
+  display: block;
+  padding: .85rem 1rem;
+  border-radius: var(--radius-sm);
+  font-family: var(--font-heading);
+  font-size: 1.2rem;
+  color: var(--text-med);
+  text-decoration: none;
+}
+.mobile-nav__list a:hover,
+.mobile-nav__list .current-menu-item > a { background: var(--surface-2); color: var(--color-gold-400); }
+.mobile-nav__list .sub-menu {
+  list-style: none;
+  padding: 0 0 .4rem 1rem;
+  margin: 0;
+  display: grid;
+  gap: .2rem;
+}
+.mobile-nav__list .sub-menu a { font-size: .95rem; color: var(--text-low); }
+
+body.is-locked { overflow: hidden; }
+
+/* Scrim for the mobile drawer */
+.mobile-scrim {
+  position: fixed;
+  inset: 0;
+  background: var(--overlay-dark);
+  z-index: calc(var(--z-drawer) - 1);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity var(--transition-normal);
+}
+.mobile-scrim.is-open { opacity: 1; pointer-events: auto; }
+
+/* ── Journal / post cards ───────────────────────────────────────────────── */
+.post-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.4rem;
+}
+.post-card { padding: 0; overflow: hidden; display: flex; flex-direction: column; }
+.post-card__media { display: block; aspect-ratio: 16 / 9; overflow: hidden; }
+.post-card__media img { width: 100%; height: 100%; object-fit: cover; transition: transform .8s var(--ease-out); }
+.post-card:hover .post-card__media img { transform: scale(1.04); }
+.post-card__body { padding: 1.4rem 1.5rem 1.6rem; }
+.post-card__title { font-family: var(--font-heading); font-size: 1.25rem; margin: .3rem 0 .6rem; }
+.post-card__title a { color: var(--text-high); text-decoration: none; }
+.post-card__title a:hover { color: var(--color-gold-400); }
+.post-card__body p { color: var(--text-med); font-size: var(--fs-sm); }
+.post-card__body .link-more { margin-top: .9rem; display: inline-flex; }
+
+.post-single__title { font-family: var(--font-heading); font-size: clamp(1.8rem, 4vw, 2.6rem); color: var(--text-high); margin: .3rem 0 1.4rem; }
+.post-single__media { border-radius: var(--radius-md); overflow: hidden; margin-bottom: 2rem; border: 1px solid var(--line-gold); }
+.post-single__foot { margin-top: 2.5rem; padding-top: 1.4rem; border-top: 1px solid var(--line-soft); display: grid; gap: .4rem; }
+
+/* ── Entry content / block editor ───────────────────────────────────────── */
+.entry-content { color: var(--text-med); line-height: 1.85; }
+.entry-content h1, .entry-content h2, .entry-content h3, .entry-content h4 {
+  font-family: var(--font-heading);
+  color: var(--text-high);
+  margin: 1.6em 0 .6em;
+  line-height: 1.2;
+}
+.entry-content h2 { font-size: clamp(1.5rem, 3vw, 2rem); }
+.entry-content h3 { font-size: 1.3rem; }
+.entry-content p { margin-bottom: 1.1em; }
+.entry-content a { color: var(--color-gold-400); }
+.entry-content ul, .entry-content ol { margin: 0 0 1.2em 1.4rem; }
+.entry-content li { margin-bottom: .4em; }
+.entry-content blockquote {
+  border-left: 3px solid var(--color-gold-500);
+  padding: .4rem 0 .4rem 1.4rem;
+  margin: 1.6em 0;
+  font-family: var(--font-heading);
+  font-style: italic;
+  font-size: 1.25rem;
+  color: var(--text-high);
+}
+.entry-content img { border-radius: var(--radius-md); margin: 1.4em 0; }
+.entry-content .wp-block-button__link,
+.entry-content button {
+  background: var(--color-secondary-500);
+  color: var(--color-white);
+  border: 0;
+  border-radius: var(--radius-sm);
+  padding: .85rem 1.6rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: .08em;
+  font-size: .72rem;
+}
+.alignwide { max-width: 1100px; margin-inline: auto; }
+.alignfull { width: 100vw; margin-left: calc(50% - 50vw); }
+
+/* Search field in generic forms */
+.search-form { display: flex; gap: .6rem; }
+.search-form .form-input { flex: 1; min-width: 0; }
+
+/* ── Comments ───────────────────────────────────────────────────────────── */
+.comment-list { list-style: none; padding: 0; margin: 1.6rem 0 2.5rem; display: grid; gap: 1.2rem; }
+.comment-list .children { list-style: none; margin: 1.2rem 0 0 2rem; display: grid; gap: 1.2rem; }
+.comment-body {
+  background: var(--surface-1);
+  border: 1px solid var(--line-soft);
+  border-radius: var(--radius-md);
+  padding: 1.2rem 1.4rem;
+}
+.comment-meta { font-size: var(--fs-xs); color: var(--text-low); margin-bottom: .5rem; }
+.comment-author { color: var(--text-high); font-weight: 600; }
+.comment-form { display: grid; gap: 1rem; margin-top: 1.4rem; }
+.comment-form input, .comment-form textarea {
+  background: var(--color-primary-900);
+  border: 1px solid var(--line-soft);
+  border-radius: var(--radius-sm);
+  color: var(--text-high);
+  padding: .8rem 1rem;
+  width: 100%;
+}
+.comment-form .form-submit { margin: 0; }
+.comment-reply-title { font-family: var(--font-heading); color: var(--text-high); }
+
+/* ── Responsive ─────────────────────────────────────────────────────────── */
+@media (max-width: 1100px) {
+  .post-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 700px) {
+  .post-grid { grid-template-columns: 1fr; }
+}

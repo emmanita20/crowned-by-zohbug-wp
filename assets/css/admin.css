@@ -95,6 +95,9 @@
 .admin-topbar .spacer { flex: 1; }
 .admin-topbar .icon-btn { color: var(--text-low); }
 .admin-content { padding: clamp(1.2rem, 3vw, 2rem); display: grid; gap: 1.4rem; align-content: start; }
+/* The console mounts views directly into <main id="main"> inside .admin-main —
+   give it the same padding/gap the .admin-content wrapper would provide. */
+.admin-main > #main { padding: clamp(1.2rem, 3vw, 2rem); display: grid; gap: 1.4rem; align-content: start; flex: 1; }
 .admin-menu-btn { display: none; }
 
 .admin-demo-note {

@@ -10,7 +10,7 @@
 import { CONFIG } from "./config.js";
 import { el, qs, qsa, icon, img, formatPrice, urlFor, openDrawer, emptyState } from "./ui.js";
 import { notify } from "./notifications.js";
-import { getProduct, suggestions, teamDiscountActive, teamPriceOf } from "./products.js";
+import { getProduct, suggestions, teamDiscountActive, teamPriceOf, displayBasePrice } from "./products.js";
 import { addToWishlistFromCart } from "./wishlist-bridge.js";
 
 /* ── Store ───────────────────────────────────────────────────────────────── */

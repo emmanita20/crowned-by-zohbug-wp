@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Create Account — Join the Crown Club | Crowned by Zohbug</title>
+  <meta name="description" content="Join the Crown Club for faster checkout, order tracking, wishlists and 10% off your first order.">
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/logo/favicon-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="../assets/logo/favicon-180.png">
+  <link rel="stylesheet" href="../assets/css/variables.css">
+  <link rel="stylesheet" href="../assets/css/reset.css">
+  <link rel="stylesheet" href="../assets/css/typography.css">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/components.css">
+  <link rel="stylesheet" href="../assets/css/wordpress.css">
+  <link rel="stylesheet" href="../assets/css/forms.css">
+  <link rel="stylesheet" href="../assets/css/navigation.css">
+  <link rel="stylesheet" href="../assets/css/products.css">
+  <link rel="stylesheet" href="../assets/css/checkout.css">
+  <link rel="stylesheet" href="../assets/css/account.css">
+  <link rel="stylesheet" href="../assets/css/admin.css">
+  <link rel="stylesheet" href="../assets/css/responsive.css">
+</head>
+<body data-page="register">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div id="chrome-announcement"></div>
+  <div id="chrome-header"></div>
+
+  <main id="main">
+    <section class="auth-wrap">
+          <div class="auth-side">
+            <img src="../assets/images/editorial/hero.jpg" alt="" aria-hidden="true" loading="lazy">
+            <div class="auth-side__quote">
+              <span class="font-script">Every Queen Deserves a Crown</span>
+              <p>“Joined for 10% off, stayed for the service. They WhatsApp me before every drop.” — Chiamaka, Abuja</p>
+            </div>
+          </div>
+          <div class="auth-main">
+            <h1>Join the <em>Crown Club</em></h1>
+            <p>Create your account for faster checkout, order tracking and wishlists — plus 10% off your first order with code CROWN10.</p>
+            <form id="register-form" novalidate>
+              <div class="form-row">
+                <div class="field">
+                  <label class="field__label" for="rg-first">First name<span class="req">*</span></label>
+                  <input class="form-input" id="rg-first" name="firstName" type="text" placeholder="Amara" autocomplete="given-name" required>
+                </div>
+                <div class="field">
+                  <label class="field__label" for="rg-last">Last name<span class="req">*</span></label>
+                  <input class="form-input" id="rg-last" name="lastName" type="text" placeholder="Obi" autocomplete="family-name" required>
+                </div>
+              </div>
+              <div class="field">
+                <label class="field__label" for="rg-email">Email address<span class="req">*</span></label>
+                <input class="form-input" id="rg-email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required>
+              </div>
+              <div class="field">
+                <label class="field__label" for="rg-phone">Phone / WhatsApp</label>
+                <input class="form-input" id="rg-phone" name="phone" type="tel" placeholder="+234 80…" autocomplete="tel">
+              </div>
+              <div class="field">
+                <label class="field__label" for="rg-password">Password<span class="req">*</span></label>
+                <div class="pw-wrap">
+                  <input class="form-input" id="rg-password" name="password" type="password" placeholder="At least 8 characters" autocomplete="new-password" required minlength="8">
+                  <button class="pw-toggle" type="button" data-pw-toggle="rg-password" aria-label="Show password"></button>
+                </div>
+                <div class="strength" id="pw-strength" data-score="0">
+                  <div class="strength__bars" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+                  <p class="strength__label"></p>
+                </div>
+              </div>
+              <div class="field">
+                <label class="field__label" for="rg-confirm">Confirm password<span class="req">*</span></label>
+                <div class="pw-wrap">
+                  <input class="form-input" id="rg-confirm" name="confirmPassword" type="password" placeholder="Repeat your password" autocomplete="new-password" required>
+                  <button class="pw-toggle" type="button" data-pw-toggle="rg-confirm" aria-label="Show password"></button>
+                </div>
+              </div>
+              <label class="check-inline field"><input type="checkbox" name="terms" required> I agree to the <a href="faqs.html#terms">Terms &amp; Conditions</a> and <a href="faqs.html#privacy">Privacy Policy</a><span class="req">*</span></label>
+              <button class="btn btn--gold btn--block" type="submit">Create My Account</button>
+            </form>
+            <p class="auth-alt">Already a member? <a href="../pages/login.html">Sign in</a></p>
+          </div>
+        </div>
+  </main>
+
+  <div id="chrome-footer"></div>
+
+  <script type="module" src="../assets/js/app.js"></script>
+</body>
+</html>

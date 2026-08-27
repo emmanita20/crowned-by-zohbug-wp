@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profile & Security | My Account | Crowned by Zohbug</title>
+  <meta name="description" content="Manage your personal details and update your password.">
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/logo/favicon-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="../assets/logo/favicon-180.png">
+  <link rel="stylesheet" href="../assets/css/variables.css">
+  <link rel="stylesheet" href="../assets/css/reset.css">
+  <link rel="stylesheet" href="../assets/css/typography.css">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/components.css">
+  <link rel="stylesheet" href="../assets/css/wordpress.css">
+  <link rel="stylesheet" href="../assets/css/forms.css">
+  <link rel="stylesheet" href="../assets/css/navigation.css">
+  <link rel="stylesheet" href="../assets/css/products.css">
+  <link rel="stylesheet" href="../assets/css/checkout.css">
+  <link rel="stylesheet" href="../assets/css/account.css">
+  <link rel="stylesheet" href="../assets/css/admin.css">
+  <link rel="stylesheet" href="../assets/css/responsive.css">
+</head>
+<body data-page="profile">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div id="chrome-announcement"></div>
+  <div id="chrome-header"></div>
+
+  <main id="main">
+    <section class="account-page">
+      <div class="container">
+        <div class="account-title">
+          <h1>Profile &amp; Security</h1>
+          <p>Keep your details current — they pre-fill at checkout.</p>
+        </div>
+        <div class="account-layout">
+          <aside class="account-nav" id="account-nav" aria-label="Account navigation"></aside>
+          <div class="profile-grid">
+            <div class="panel">
+              <h2 class="h3-style">Personal Details</h2>
+              <form id="profile-form" novalidate>
+                <div class="form-row">
+                  <div class="field">
+                    <label class="field__label" for="pf-first">First name</label>
+                    <input class="form-input" id="pf-first" name="firstName" type="text" autocomplete="given-name">
+                  </div>
+                  <div class="field">
+                    <label class="field__label" for="pf-last">Last name</label>
+                    <input class="form-input" id="pf-last" name="lastName" type="text" autocomplete="family-name">
+                  </div>
+                </div>
+                <div class="form-row">
+                  <div class="field">
+                    <label class="field__label" for="pf-email">Email</label>
+                    <input class="form-input" id="pf-email" name="email" type="email" autocomplete="email">
+                  </div>
+                  <div class="field">
+                    <label class="field__label" for="pf-phone">Phone / WhatsApp</label>
+                    <input class="form-input" id="pf-phone" name="phone" type="tel" autocomplete="tel">
+                  </div>
+                </div>
+                <button class="btn btn--gold" type="submit">Save Changes</button>
+              </form>
+            </div>
+            <div class="panel">
+              <h2 class="h3-style">Change Password</h2>
+              <form id="password-form" novalidate>
+                <div class="field">
+                  <label class="field__label" for="pf-new">New password</label>
+                  <div class="pw-wrap">
+                    <input class="form-input" id="pf-new" name="newPassword" type="password" placeholder="At least 8 characters" autocomplete="new-password" minlength="8">
+                    <button class="pw-toggle" type="button" data-pw-toggle="pf-new" aria-label="Show password"></button>
+                  </div>
+                  <div class="strength" id="pw-strength" data-score="0">
+                    <div class="strength__bars" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+                    <p class="strength__label"></p>
+                  </div>
+                </div>
+                <div class="field">
+                  <label class="field__label" for="pf-confirm">Confirm new password</label>
+                  <div class="pw-wrap">
+                    <input class="form-input" id="pf-confirm" name="confirmPassword" type="password" autocomplete="new-password">
+                    <button class="pw-toggle" type="button" data-pw-toggle="pf-confirm" aria-label="Show password"></button>
+                  </div>
+                </div>
+                <button class="btn btn--dark" type="submit">Update Password</button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="chrome-footer"></div>
+
+  <script type="module" src="../assets/js/app.js"></script>
+</body>
+</html>

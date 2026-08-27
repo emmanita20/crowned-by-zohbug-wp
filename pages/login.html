@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign In | Crowned by Zohbug</title>
+  <meta name="description" content="Sign in to your Crowned by Zohbug account to track orders, manage your wishlist and checkout faster.">
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/logo/favicon-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="../assets/logo/favicon-180.png">
+  <link rel="stylesheet" href="../assets/css/variables.css">
+  <link rel="stylesheet" href="../assets/css/reset.css">
+  <link rel="stylesheet" href="../assets/css/typography.css">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/components.css">
+  <link rel="stylesheet" href="../assets/css/wordpress.css">
+  <link rel="stylesheet" href="../assets/css/forms.css">
+  <link rel="stylesheet" href="../assets/css/navigation.css">
+  <link rel="stylesheet" href="../assets/css/products.css">
+  <link rel="stylesheet" href="../assets/css/checkout.css">
+  <link rel="stylesheet" href="../assets/css/account.css">
+  <link rel="stylesheet" href="../assets/css/admin.css">
+  <link rel="stylesheet" href="../assets/css/responsive.css">
+</head>
+<body data-page="login">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div id="chrome-announcement"></div>
+  <div id="chrome-header"></div>
+
+  <main id="main">
+    <section class="auth-wrap">
+          <div class="auth-side">
+            <img src="../assets/images/editorial/hero.jpg" alt="" aria-hidden="true" loading="lazy">
+            <div class="auth-side__quote">
+              <span class="font-script">Every Queen Deserves a Crown</span>
+              <p>“My Sovereign arrived in 24 hours and the lace melted instantly. I've never felt more like myself.” — Amara, Lagos</p>
+            </div>
+          </div>
+          <div class="auth-main">
+            <h1>Welcome Back, <em>Queen</em></h1>
+            <p>Sign in to track orders, save your wishlist and check out faster.</p>
+            <form id="login-form" novalidate>
+              <div class="field">
+                <label class="field__label" for="li-email">Email address<span class="req">*</span></label>
+                <input class="form-input" id="li-email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required>
+              </div>
+              <div class="field">
+                <label class="field__label" for="li-password">Password<span class="req">*</span></label>
+                <div class="pw-wrap">
+                  <input class="form-input" id="li-password" name="password" type="password" placeholder="Your password" autocomplete="current-password" required minlength="8">
+                  <button class="pw-toggle" type="button" data-pw-toggle="li-password" aria-label="Show password"></button>
+                </div>
+              </div>
+              <div class="form-between">
+                <label class="check-inline"><input type="checkbox" name="remember"> Remember me</label>
+                <a href="../pages/forgot-password.html">Forgot password?</a>
+              </div>
+              <button class="btn btn--gold btn--block" type="submit">Sign In</button>
+            </form>
+            <div class="auth-sep"><span>Try a demo persona</span></div>
+          <div class="demo-row">
+            <button class="chip" type="button" data-demo-login="queen@demo.com">Queen (customer)</button>
+            <button class="chip" type="button" data-demo-login="staff@demo.com">Staff</button>
+            <button class="chip" type="button" data-demo-login="admin@demo.com" data-admin>Admin</button>
+            <button class="chip" type="button" data-demo-login="owner@demo.com" data-admin>Super Admin</button>
+          </div>
+            <p class="auth-alt">New to the court? <a href="../pages/register.html">Create an account</a></p>
+            <div class="auth-foot">
+              <p><svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 5 5.5v6c0 4.5 3 7.6 7 9.5 4-1.9 7-5 7-9.5v-6L12 3z"/></svg> Demo mode: sign-in is simulated locally. No data leaves your browser.</p>
+            </div>
+          </div>
+        </div>
+  </main>
+
+  <div id="chrome-footer"></div>
+
+  <script type="module" src="../assets/js/app.js"></script>
+</body>
+</html>

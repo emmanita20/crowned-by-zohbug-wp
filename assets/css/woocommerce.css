@@ -1,0 +1,213 @@
+/* ==========================================================================
+   Crowned by Zohbug — WooCommerce overrides
+   Bridges WooCommerce's generated markup to the dark/gold design system.
+   General product cards live in products.css; this file styles the pieces
+   only WooCommerce renders (cart tables, forms, notices, tabs, checkout).
+   ========================================================================== */
+
+/* ── Notices ─────────────────────────────────────────────────────────────── */
+.woocommerce .woocommerce-message,
+.woocommerce .woocommerce-info,
+.woocommerce .woocommerce-error,
+.woocommerce .woocommerce-notice {
+  background: var(--surface-1);
+  border: 1px solid var(--line-gold);
+  border-top-width: 3px;
+  border-radius: var(--radius-md);
+  padding: 1rem 1.25rem;
+  color: var(--text-med);
+  font-size: var(--fs-sm);
+}
+.woocommerce .woocommerce-error { border-top-color: var(--color-error); }
+.woocommerce-message a,
+.woocommerce-info a { color: var(--color-gold-400); }
+
+/* ── Shop loop / grid ───────────────────────────────────────────────────── */
+.woocommerce ul.products {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.4rem;
+  list-style: none;
+  padding: 0;
+}
+.woocommerce ul.products li.product {
+  margin: 0;
+  width: auto !important;
+  float: none;
+}
+.woocommerce .result-count,
+.woocommerce .woocommerce-result-count {
+  color: var(--text-low);
+  font-size: var(--fs-sm);
+  letter-spacing: .04em;
+  margin-bottom: var(--space-lg);
+}
+.woocommerce .woocommerce-ordering select {
+  background: var(--surface-1);
+  color: var(--text-high);
+  border: 1px solid var(--line-gold);
+  border-radius: var(--radius-sm);
+  padding: .6rem 2.2rem .6rem .9rem;
+}
+
+/* Pagination */
+.woocommerce nav.woocommerce-pagination ul {
+  display: inline-flex;
+  gap: .4rem;
+  border: 0;
+  margin-top: var(--space-2xl);
+}
+.woocommerce nav.woocommerce-pagination ul li {
+  border: 0;
+  margin: 0;
+}
+.woocommerce nav.woocommerce-pagination ul li span,
+.woocommerce nav.woocommerce-pagination ul li a {
+  display: inline-grid;
+  place-items: center;
+  min-width: 40px;
+  height: 40px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--line-gold);
+  color: var(--text-med);
+  background: var(--surface-1);
+  text-decoration: none;
+}
+.woocommerce nav.woocommerce-pagination ul li a:hover,
+.woocommerce nav.woocommerce-pagination ul li span.current {
+  background: var(--color-gold-500);
+  border-color: var(--color-gold-500);
+  color: #17110B;
+}
+
+/* ── Single product ─────────────────────────────────────────────────────── */
+.woocommerce div.product { display: grid; grid-template-columns: 1.08fr 1fr; gap: clamp(2rem, 5vw, 4.5rem); align-items: start; }
+.woocommerce div.product .woocommerce-product-gallery { margin: 0; }
+.woocommerce div.product .summary { margin: 0; }
+.woocommerce div.product .product_title { font-family: var(--font-heading); color: var(--text-high); font-size: clamp(1.7rem, 3vw, 2.4rem); }
+.woocommerce div.product p.price,
+.woocommerce div.product span.price { color: var(--color-gold-400); font-size: 1.4rem; font-weight: 600; }
+.woocommerce .single-product div.product form.cart { margin-block: 1.4rem; display: flex; gap: .8rem; align-items: center; flex-wrap: wrap; }
+.woocommerce .quantity .qty {
+  width: 70px;
+  background: var(--surface-1);
+  border: 1px solid var(--line-gold);
+  border-radius: var(--radius-sm);
+  color: var(--text-high);
+  padding: .7rem;
+  text-align: center;
+}
+.woocommerce a.button,
+.woocommerce button.button,
+.woocommerce input.button,
+.woocommerce #respond input#submit {
+  background: var(--color-secondary-500);
+  color: var(--color-white);
+  border: 0;
+  border-radius: var(--radius-sm);
+  padding: .85rem 1.6rem;
+  font-weight: 600;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  font-size: .72rem;
+  transition: background var(--transition-fast), transform var(--transition-fast);
+}
+.woocommerce a.button:hover,
+.woocommerce button.button:hover,
+.woocommerce input.button:hover {
+  background: var(--color-secondary-700);
+  color: var(--color-white);
+}
+.woocommerce a.button.alt,
+.woocommerce button.button.alt,
+.woocommerce input.button.alt,
+.woocommerce #respond input#submit.alt {
+  background: var(--color-gold-500);
+  color: #17110B;
+}
+.woocommerce a.button.alt:hover,
+.woocommerce button.button.alt:hover { background: var(--color-gold-400); }
+
+/* Tabs */
+.woocommerce div.product .woocommerce-tabs { grid-column: 1 / -1; margin-top: var(--space-3xl); }
+.woocommerce .woocommerce-tabs ul.tabs { border-bottom: 1px solid var(--line-gold); padding: 0; }
+.woocommerce .woocommerce-tabs ul.tabs li {
+  background: transparent;
+  border: 0;
+  margin: 0;
+}
+.woocommerce .woocommerce-tabs ul.tabs li a { color: var(--text-low); font-weight: 600; text-transform: uppercase; letter-spacing: .12em; font-size: .72rem; }
+.woocommerce .woocommerce-tabs ul.tabs li.active a,
+.woocommerce .woocommerce-tabs ul.tabs li a:hover { color: var(--color-gold-400); }
+.woocommerce .woocommerce-tabs .panel { background: transparent; padding: var(--space-xl) 0; color: var(--text-med); }
+
+/* ── Cart / checkout tables ─────────────────────────────────────────────── */
+.woocommerce table.shop_table {
+  background: var(--surface-1);
+  border: 1px solid var(--line-soft);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  color: var(--text-med);
+}
+.woocommerce table.shop_table th,
+.woocommerce table.shop_table td {
+  border-color: var(--line-soft);
+  padding: 1rem 1.2rem;
+  vertical-align: middle;
+}
+.woocommerce table.shop_table th { color: var(--text-high); font-size: .72rem; letter-spacing: .14em; text-transform: uppercase; }
+.woocommerce-cart td.product-name a,
+.woocommerce-checkout td.product-name a { color: var(--text-high); }
+.woocommerce .cart_totals h2,
+.woocommerce .cross-sells h2,
+.woocommerce .related h2,
+.woocommerce .upsells h2 {
+  font-family: var(--font-heading);
+  color: var(--text-high);
+}
+.woocommerce form .form-row label { color: var(--text-med); font-size: var(--fs-sm); }
+.woocommerce form .form-row input.input-text,
+.woocommerce form .form-row textarea,
+.woocommerce form .form-row select {
+  background: var(--color-primary-900);
+  border: 1px solid var(--line-soft);
+  border-radius: var(--radius-sm);
+  color: var(--text-high);
+  padding: .8rem 1rem;
+}
+.woocommerce form .form-row input.input-text:focus,
+.woocommerce form .form-row textarea:focus { border-color: var(--line-gold-strong); outline: none; }
+.woocommerce-checkout #payment { background: var(--surface-2); border-radius: var(--radius-md); }
+.woocommerce-checkout #payment ul.payment_methods { border-bottom: 1px solid var(--line-soft); color: var(--text-med); }
+.woocommerce-checkout #payment div.payment_box { background: var(--surface-3); color: var(--text-med); }
+.woocommerce-checkout #payment div.payment_box::before { border-bottom-color: var(--surface-3); }
+
+/* ── Account / login ────────────────────────────────────────────────────── */
+.woocommerce-account .woocommerce-MyAccount-navigation ul { list-style: none; padding: 0; display: grid; gap: .3rem; }
+.woocommerce-account .woocommerce-MyAccount-navigation a {
+  display: block;
+  padding: .7rem .9rem;
+  border-radius: var(--radius-sm);
+  color: var(--text-med);
+  text-decoration: none;
+}
+.woocommerce-account .woocommerce-MyAccount-navigation a:hover,
+.woocommerce-account .woocommerce-MyAccount-navigation .is-active a {
+  background: rgba(214,168,79,.1);
+  color: var(--color-gold-400);
+}
+.woocommerce-account .woocommerce-MyAccount-content { color: var(--text-med); }
+.woocommerce-account .woocommerce-MyAccount-content a { color: var(--color-gold-400); }
+
+/* Star rating */
+.woocommerce .star-rating { color: var(--color-gold-500); }
+.woocommerce .star-rating::before { color: rgba(255,255,255,.18); }
+
+/* Responsive */
+@media (max-width: 1000px) {
+  .woocommerce ul.products { grid-template-columns: repeat(3, 1fr); }
+  .woocommerce div.product { grid-template-columns: 1fr; }
+}
+@media (max-width: 700px) {
+  .woocommerce ul.products { grid-template-columns: repeat(2, 1fr); }
+}

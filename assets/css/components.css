@@ -578,3 +578,129 @@ body.is-locked { overflow: hidden; }
   .chat-panel { right: .8rem; left: .8rem; width: auto; bottom: 7.4rem; }
   .chat-fabs { right: .8rem; bottom: .8rem; }
 }
+
+/* ── Tick / feature lists (static marketing copy) ───────────────────────── */
+.feature-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 var(--space-xl);
+  display: grid;
+  gap: .7rem;
+}
+.feature-list li {
+  position: relative;
+  padding-left: 1.9rem;
+  color: var(--ink-med, var(--text-med));
+}
+.section--burgundy .feature-list li,
+.final-cta .feature-list li,
+.newsletter .feature-list li { color: var(--text-med); }
+.feature-list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: .15em;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: var(--color-secondary-100);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23A8064A' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m4.5 12.5 5 5 10-11'/%3E%3C/svg%3E");
+  background-size: 11px 11px;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* ── Static-page helpers (storefront HTML pages) ────────────────────────── */
+
+/* Inline checkbox label (auth pages, terms) */
+.check-inline {
+  display: flex;
+  align-items: flex-start;
+  gap: .55rem;
+  font-size: var(--fs-sm);
+  color: var(--text-med);
+  margin-bottom: var(--space-lg);
+}
+.check-inline input { width: 16px; height: 16px; margin-top: .2rem; accent-color: var(--color-gold-500); flex: none; }
+.check-inline a { color: var(--color-gold-400); }
+
+/* Space-between row inside forms (remember me / forgot) */
+.form-between {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: .6rem;
+  margin-bottom: var(--space-lg);
+  font-size: var(--fs-xs);
+}
+.form-between a { color: var(--color-gold-400); }
+
+/* Demo persona buttons row */
+.demo-row { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: var(--space-md); }
+.demo-row .chip { flex: 1 1 auto; text-align: center; }
+
+/* Auth layout with no image side (forgot/reset) */
+.auth-wrap--single { grid-template-columns: minmax(0, 520px); justify-content: center; }
+
+/* Contact page */
+.contact-layout {
+  display: grid;
+  grid-template-columns: 1fr 1.1fr;
+  gap: clamp(1.5rem, 4vw, 3.5rem);
+  align-items: start;
+}
+.stack-lg { display: flex; flex-direction: column; gap: var(--space-lg); }
+.contact-card {
+  display: flex;
+  gap: 1.1rem;
+  align-items: flex-start;
+}
+.contact-card__icon {
+  flex: none;
+  width: 46px; height: 46px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  border: 1px solid var(--line-gold);
+  color: var(--color-gold-500);
+  background: rgba(214,168,79,.08);
+}
+.contact-card h3 { font-size: 1.05rem; margin-bottom: .35rem; }
+.contact-card p { font-size: var(--fs-sm); color: var(--text-med); margin-bottom: .3rem; }
+.contact-card a { color: var(--color-gold-400); }
+
+/* Wig-care steps */
+.steps-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-lg);
+}
+.care-step { position: relative; padding-top: 3.4rem; }
+.care-step__num {
+  position: absolute;
+  top: 1.2rem; left: 1.4rem;
+  font-family: var(--font-heading);
+  font-size: 1.6rem;
+  color: var(--color-gold-500);
+  opacity: .55;
+}
+.care-step h3 { font-size: 1.12rem; margin-bottom: .55rem; color: var(--text-high); }
+.care-step p { font-size: var(--fs-sm); color: var(--text-med); }
+
+/* Reviews listing page */
+.reviews-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-lg);
+}
+@media (max-width: 900px) {
+  .contact-layout, .steps-grid, .reviews-grid { grid-template-columns: 1fr; }
+  .reviews-grid { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 620px) {
+  .reviews-grid { grid-template-columns: 1fr; }
+}
+
+/* Panel subheading */
+.h3-style { font-family: var(--font-heading); font-size: 1.3rem; color: var(--text-high); }
