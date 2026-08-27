@@ -7,6 +7,23 @@
  */
 
 get_header();
+
+// If the front page has been built with Elementor (e.g. by importing an
+// Elementor kit or designing in the editor), render that content full-width
+// via the_content() — Elementor hooks into it. Otherwise fall back to the
+// theme's hard-coded static homepage below.
+if ( have_posts() && cbz_is_built_with_elementor( get_option( 'page_on_front' ) ) ) :
+	while ( have_posts() ) :
+		the_post();
+		?>
+<main id="main" class="site-main site-main--elementor">
+	<?php the_content(); ?>
+</main>
+		<?php
+	endwhile;
+	get_footer();
+	return;
+endif;
 ?>
 
 <main id="main" class="site-main">

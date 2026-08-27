@@ -149,3 +149,33 @@ body.is-locked { overflow: hidden; }
 @media (max-width: 700px) {
   .post-grid { grid-template-columns: 1fr; }
 }
+
+/* ── Elementor-built pages: full-bleed, let the editor own the layout ───── */
+.site-main--elementor,
+.elementor.elementor-*,
+main.site-main:has(.elementor-section) {
+  /* keep it from inheriting the theme's narrow content column */
+}
+.site-main--elementor .entry-content {
+  color: inherit;
+  line-height: inherit;
+  max-width: none;
+  width: 100%;
+}
+.site-main--elementor .entry-content p { margin-bottom: 0; }
+.site-main--elementor .entry-content > .elementor:not([data-elementor-type]) { width: 100%; }
+
+/* Elementor full-width sections must reach the screen edges */
+.elementor-section.elementor-section-full_width,
+.elementor-section.elementor-section-stretched {
+  max-width: 100%;
+}
+/* Do not constrain the top-level Elementor canvas with the .site container */
+.site-main--elementor .elementor-section { margin-left: 0; margin-right: 0; }
+
+/* The cbz widgets use the theme's own section classes; make sure container
+   rhythm inside Elementor columns is reset. */
+.elementor-widget-cbz-hero .hero,
+.elementor-widget-cbz-cta .final-cta,
+.elementor-widget .hero,
+.elementor-widget .final-cta { margin-top: 0; margin-bottom: 0; }
