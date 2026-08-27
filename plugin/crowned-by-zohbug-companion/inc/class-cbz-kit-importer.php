@@ -456,6 +456,12 @@ class CBZ_Companion_Kit_Importer {
 			update_option( 'page_on_front', $created['home'] );
 		}
 
+		// Seed the demo WooCommerce catalog (products + categories + Shop
+		// page) so product grids are populated straight after import.
+		if ( class_exists( 'CBZ_Companion_Demo' ) ) {
+			( new CBZ_Companion_Demo() )->seed();
+		}
+
 		update_option( self::OPTION, CBZ_COMPANION_VERSION );
 
 		// Flush Elementor CSS so the new pages render.
@@ -527,6 +533,7 @@ class CBZ_Companion_Kit_Importer {
 	public function render() {
 		$status = isset( $_GET['cbz_kit'] ) ? sanitize_key( wp_unslash( $_GET['cbz_kit'] ) ) : '';
 		$has_el = did_action( 'elementor/loaded' );
+		$has_wc = class_exists( 'WooCommerce' );
 		?>
 		<div class="wrap">
 			<h1><?php esc_html_e( 'Crowned by Zohbug — Template Kit', 'crowned-by-zohbug-companion' ); ?></h1>
@@ -537,6 +544,20 @@ class CBZ_Companion_Kit_Importer {
 				<div class="notice notice-success is-dismissible"><p><?php esc_html_e( 'JSON kit written to plugin/template-kit/cbz-kit.json.', 'crowned-by-zohbug-companion' ); ?></p></div>
 			<?php elseif ( 'no-elementor' === $status ) : ?>
 				<div class="notice notice-error is-dismissible"><p><?php esc_html_e( 'Elementor must be installed and active to import the kit.', 'crowned-by-zohbug-companion' ); ?></p></div>
+			<?php elseif ( 'seeded' === $status ) : ?>
+				<div class="notice notice-success is-dismissible"><p>
+					<?php
+					printf(
+						/* translators: 1: created count, 2: skipped count */
+						esc_html__( 'Demo catalog ready: %1$s product(s) created, %2$s already present.', 'crowned-by-zohbug-companion' ),
+						isset( $_GET['cbz_created'] ) ? (int) $_GET['cbz_created'] : 0,
+						isset( $_GET['cbz_skipped'] ) ? (int) $_GET['cbz_skipped'] : 0
+					);
+					?>
+					<a href="<?php echo esc_url( $has_wc ? admin_url( 'edit.php?post_type=product' ) : home_url( '/' ) ); ?>"><?php esc_html_e( 'View products', 'crowned-by-zohbug-companion' ); ?> →</a>
+				</p></div>
+			<?php elseif ( 'no-woocommerce' === $status ) : ?>
+				<div class="notice notice-error is-dismissible"><p><?php esc_html_e( 'Install and activate WooCommerce to seed the demo catalog.', 'crowned-by-zohbug-companion' ); ?></p></div>
 			<?php endif; ?>
 
 			<p style="max-width:680px;font-size:15px;">
@@ -559,6 +580,20 @@ class CBZ_Companion_Kit_Importer {
 					</form>
 				<?php else : ?>
 					<div class="notice notice-warning inline"><p><?php esc_html_e( 'Install and activate Elementor to enable the importer.', 'crowned-by-zohbug-companion' ); ?></p></div>
+				<?php endif; ?>
+			</div>
+
+			<div class="card" style="max-width:680px;margin-top:1rem;">
+				<h2><?php esc_html_e( 'Demo catalog (sample products)', 'crowned-by-zohbug-companion' ); ?></h2>
+				<p><?php esc_html_e( 'Creates 10 sample WooCommerce products (The Sovereign, The Monarch, Queen Aurelia, etc.) with prices in Naira, categories, featured flags and the bundled product imagery — so the shop and the homepage product grid are populated. Safe to run more than once.', 'crowned-by-zohbug-companion' ); ?></p>
+				<?php if ( $has_wc ) : ?>
+					<form method="post" action="<?php echo esc_url( admin_url( 'admin-post.php' ) ); ?>">
+						<input type="hidden" name="action" value="cbz_seed_demo">
+						<?php wp_nonce_field( CBZ_Companion_Demo::NONCE ); ?>
+						<p><button class="button button-primary" type="submit"><?php esc_html_e( 'Install demo products', 'crowned-by-zohbug-companion' ); ?></button></p>
+					</form>
+				<?php else : ?>
+					<div class="notice notice-warning inline"><p><?php esc_html_e( 'Install and activate WooCommerce to add demo products.', 'crowned-by-zohbug-companion' ); ?></p></div>
 				<?php endif; ?>
 			</div>
 

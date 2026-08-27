@@ -27,6 +27,7 @@ require_once CBZ_COMPANION_DIR . 'inc/class-cbz-cpt.php';
 require_once CBZ_COMPANION_DIR . 'inc/class-cbz-settings.php';
 require_once CBZ_COMPANION_DIR . 'inc/class-cbz-shortcodes.php';
 require_once CBZ_COMPANION_DIR . 'inc/class-cbz-forms.php';
+require_once CBZ_COMPANION_DIR . 'inc/class-cbz-demo.php';
 require_once CBZ_COMPANION_DIR . 'inc/class-cbz-kit-importer.php';
 
 /**
@@ -54,6 +55,7 @@ function cbz_companion_boot() {
 	new CBZ_Companion_Settings();
 	new CBZ_Companion_Shortcodes();
 	new CBZ_Companion_Forms();
+	new CBZ_Companion_Demo();
 
 	if ( did_action( 'elementor/loaded' ) ) {
 		new CBZ_Companion_Kit_Importer();
