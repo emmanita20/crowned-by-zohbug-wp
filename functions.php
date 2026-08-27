@@ -20,7 +20,9 @@ define( 'CBZ_THEME_URI', get_template_directory_uri() );
 require CBZ_THEME_DIR . '/inc/setup.php';
 require CBZ_THEME_DIR . '/inc/enqueue.php';
 require CBZ_THEME_DIR . '/inc/template-functions.php';
+require CBZ_THEME_DIR . '/inc/forms.php';
 require CBZ_THEME_DIR . '/inc/elementor.php';
+require CBZ_THEME_DIR . '/inc/plugins.php';
 require CBZ_THEME_DIR . '/inc/woocommerce.php';
 require CBZ_THEME_DIR . '/inc/chat.php';
 

@@ -12,14 +12,14 @@ if ( ! defined( 'ABSPATH' ) ) {
 /**
  * Product grid widget.
  */
-class CBZ_Widget_Product_Grid extends \Elementor\Widget_Base {
+class CBZ_Widget_Product_Grid extends CBZ_Widget_Base {
 
 	public function get_name() {
 		return 'cbz-product-grid';
 	}
 
 	public function get_title() {
-		return __( 'CBZ Product Grid', 'crowned-by-zohbug' );
+		return __( 'CBZ Product Grid', 'crowned-by-zohbug-wp' );
 	}
 
 	public function get_icon() {
@@ -37,38 +37,38 @@ class CBZ_Widget_Product_Grid extends \Elementor\Widget_Base {
 	protected function register_controls() {
 		$this->start_controls_section(
 			'content',
-			array( 'label' => __( 'Product Grid', 'crowned-by-zohbug' ) )
+			array( 'label' => __( 'Product Grid', 'crowned-by-zohbug-wp' ) )
 		);
 
 		$this->add_control(
 			'eyebrow',
 			array(
-				'label'   => __( 'Eyebrow label', 'crowned-by-zohbug' ),
+				'label'   => __( 'Eyebrow label', 'crowned-by-zohbug-wp' ),
 				'type'    => \Elementor\Controls_Manager::TEXT,
-				'default' => __( 'The Royal Collection', 'crowned-by-zohbug' ),
+				'default' => __( 'The Royal Collection', 'crowned-by-zohbug-wp' ),
 			)
 		);
 
 		$this->add_control(
 			'title',
 			array(
-				'label'   => __( 'Title', 'crowned-by-zohbug' ),
+				'label'   => __( 'Title', 'crowned-by-zohbug-wp' ),
 				'type'    => \Elementor\Controls_Manager::TEXT,
-				'default' => __( 'Crowned Favourites', 'crowned-by-zohbug' ),
+				'default' => __( 'Crowned Favourites', 'crowned-by-zohbug-wp' ),
 			)
 		);
 
 		$this->add_control(
 			'source',
 			array(
-				'label'   => __( 'Show', 'crowned-by-zohbug' ),
+				'label'   => __( 'Show', 'crowned-by-zohbug-wp' ),
 				'type'    => \Elementor\Controls_Manager::SELECT,
 				'options' => array(
-					'featured'    => __( 'Featured products', 'crowned-by-zohbug' ),
-					'best_seller' => __( 'Best sellers', 'crowned-by-zohbug' ),
-					'recent'      => __( 'Newest arrivals', 'crowned-by-zohbug' ),
-					'sale'        => __( 'On sale', 'crowned-by-zohbug' ),
-					'ids'         => __( 'Manual selection', 'crowned-by-zohbug' ),
+					'featured'    => __( 'Featured products', 'crowned-by-zohbug-wp' ),
+					'best_seller' => __( 'Best sellers', 'crowned-by-zohbug-wp' ),
+					'recent'      => __( 'Newest arrivals', 'crowned-by-zohbug-wp' ),
+					'sale'        => __( 'On sale', 'crowned-by-zohbug-wp' ),
+					'ids'         => __( 'Manual selection', 'crowned-by-zohbug-wp' ),
 				),
 				'default' => 'featured',
 			)
@@ -77,8 +77,8 @@ class CBZ_Widget_Product_Grid extends \Elementor\Widget_Base {
 		$this->add_control(
 			'ids',
 			array(
-				'label'       => __( 'Product IDs', 'crowned-by-zohbug' ),
-				'description' => __( 'Comma-separated IDs (used with "Manual selection").', 'crowned-by-zohbug' ),
+				'label'       => __( 'Product IDs', 'crowned-by-zohbug-wp' ),
+				'description' => __( 'Comma-separated IDs (used with "Manual selection").', 'crowned-by-zohbug-wp' ),
 				'type'        => \Elementor\Controls_Manager::TEXT,
 				'condition'   => array( 'source' => 'ids' ),
 			)
@@ -87,7 +87,7 @@ class CBZ_Widget_Product_Grid extends \Elementor\Widget_Base {
 		$this->add_control(
 			'count',
 			array(
-				'label'   => __( 'Products to show', 'crowned-by-zohbug' ),
+				'label'   => __( 'Products to show', 'crowned-by-zohbug-wp' ),
 				'type'    => \Elementor\Controls_Manager::NUMBER,
 				'min'     => 1,
 				'max'     => 24,
@@ -100,7 +100,7 @@ class CBZ_Widget_Product_Grid extends \Elementor\Widget_Base {
 
 	protected function render() {
 		if ( ! function_exists( 'wc_get_products' ) ) {
-			echo '<p>' . esc_html__( 'WooCommerce is required for this widget.', 'crowned-by-zohbug' ) . '</p>';
+			echo '<p>' . esc_html__( 'WooCommerce is required for this widget.', 'crowned-by-zohbug-wp' ) . '</p>';
 			return;
 		}
 
@@ -140,7 +140,7 @@ class CBZ_Widget_Product_Grid extends \Elementor\Widget_Base {
 		$product_ids = wc_get_products( $args );
 
 		if ( empty( $product_ids ) ) {
-			echo '<p>' . esc_html__( 'No products found.', 'crowned-by-zohbug' ) . '</p>';
+			echo '<p>' . esc_html__( 'No products found.', 'crowned-by-zohbug-wp' ) . '</p>';
 			return;
 		}
 		?>

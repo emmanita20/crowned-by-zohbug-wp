@@ -16,9 +16,9 @@ get_header();
 				the_post();
 				?>
 				<article id="post-<?php the_ID(); ?>" <?php post_class( 'post-single' ); ?>>
-					<nav class="breadcrumbs" aria-label="<?php esc_attr_e( 'Breadcrumb', 'crowned-by-zohbug' ); ?>">
+					<nav class="breadcrumbs" aria-label="<?php esc_attr_e( 'Breadcrumb', 'crowned-by-zohbug-wp' ); ?>">
 						<ol>
-							<li><a href="<?php echo esc_url( home_url( '/' ) ); ?>"><?php esc_html_e( 'Home', 'crowned-by-zohbug' ); ?></a></li>
+							<li><a href="<?php echo esc_url( home_url( '/' ) ); ?>"><?php esc_html_e( 'Home', 'crowned-by-zohbug-wp' ); ?></a></li>
 							<li aria-current="page"><?php the_title(); ?></li>
 						</ol>
 					</nav>
@@ -35,7 +35,7 @@ get_header();
 						the_content();
 						wp_link_pages(
 							array(
-								'before' => '<div class="page-links">' . esc_html__( 'Pages:', 'crowned-by-zohbug' ),
+								'before' => '<div class="page-links">' . esc_html__( 'Pages:', 'crowned-by-zohbug-wp' ),
 								'after'  => '</div>',
 							)
 						);

@@ -24,7 +24,7 @@ function cbz_chat_customize_register( $wp_customize ) {
 	$wp_customize->add_section(
 		'cbz_chat',
 		array(
-			'title'    => __( 'Crown Concierge Chat', 'crowned-by-zohbug' ),
+			'title'    => __( 'Crown Concierge Chat', 'crowned-by-zohbug-wp' ),
 			'priority' => 160,
 		)
 	);
@@ -39,7 +39,7 @@ function cbz_chat_customize_register( $wp_customize ) {
 	$wp_customize->add_control(
 		'cbz_chat_enabled',
 		array(
-			'label'   => __( 'Enable concierge chat widget', 'crowned-by-zohbug' ),
+			'label'   => __( 'Enable concierge chat widget', 'crowned-by-zohbug-wp' ),
 			'section' => 'cbz_chat',
 			'type'    => 'checkbox',
 		)
@@ -55,8 +55,8 @@ function cbz_chat_customize_register( $wp_customize ) {
 	$wp_customize->add_control(
 		'cbz_whatsapp',
 		array(
-			'label'       => __( 'WhatsApp link', 'crowned-by-zohbug' ),
-			'description' => __( 'Full wa.me link, e.g. https://wa.me/2348012345678', 'crowned-by-zohbug' ),
+			'label'       => __( 'WhatsApp link', 'crowned-by-zohbug-wp' ),
+			'description' => __( 'Full wa.me link, e.g. https://wa.me/2348012345678', 'crowned-by-zohbug-wp' ),
 			'section'     => 'cbz_chat',
 			'type'        => 'url',
 		)
@@ -65,14 +65,14 @@ function cbz_chat_customize_register( $wp_customize ) {
 	$wp_customize->add_setting(
 		'cbz_announcement_lead',
 		array(
-			'default'           => __( 'Free shipping on selected orders', 'crowned-by-zohbug' ),
+			'default'           => __( 'Free shipping on selected orders', 'crowned-by-zohbug-wp' ),
 			'sanitize_callback' => 'sanitize_text_field',
 		)
 	);
 	$wp_customize->add_control(
 		'cbz_announcement_lead',
 		array(
-			'label'   => __( 'Announcement bar text', 'crowned-by-zohbug' ),
+			'label'   => __( 'Announcement bar text', 'crowned-by-zohbug-wp' ),
 			'section' => 'cbz_chat',
 			'type'    => 'text',
 		)
@@ -106,10 +106,10 @@ function cbz_render_chat_fab() {
 	if ( ! $wa ) {
 		return;
 	}
-	$url = $wa . ( str_contains( $wa, '?' ) ? '&' : '?' ) . 'text=' . rawurlencode( __( 'Hello Crowned by Zohbug 👑', 'crowned-by-zohbug' ) );
+	$url = $wa . ( str_contains( $wa, '?' ) ? '&' : '?' ) . 'text=' . rawurlencode( __( 'Hello Crowned by Zohbug 👑', 'crowned-by-zohbug-wp' ) );
 	?>
 	<a class="chat-fab chat-fab--wa" href="<?php echo esc_url( $url ); ?>" target="_blank" rel="noopener noreferrer"
-		aria-label="<?php esc_attr_e( 'Chat with us on WhatsApp', 'crowned-by-zohbug' ); ?>">
+		aria-label="<?php esc_attr_e( 'Chat with us on WhatsApp', 'crowned-by-zohbug-wp' ); ?>">
 		<svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
 			<path d="M21 12a8.5 8.5 0 0 1-12.4 7.5L3 21l1.6-5.2A8.5 8.5 0 1 1 21 12z"/>
 		</svg>

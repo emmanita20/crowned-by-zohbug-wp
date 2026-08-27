@@ -1,0 +1,299 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!-- This is a WordPress eXtended RSS (WXR) demo-content file for the
+     "One Click Demo Import" plugin. It creates the store pages and
+     WooCommerce products. Images use the theme's bundled assets. -->
+<rss version="2.0"
+	xmlns:excerpt="http://wordpress.org/export/1.2/excerpt/"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:wp="http://wordpress.org/export/1.2/">
+<channel>
+	<title>Crowned by Zohbug Demo</title>
+	<link>https://www.crownedbyzohbug.com</link>
+	<description>Demo content</description>
+	<wp:wxr_version>1.2</wp:wxr_version>
+	<wp:base_site_url>https://www.crownedbyzohbug.com</wp:base_site_url>
+	<wp:base_blog_url>https://www.crownedbyzohbug.com</wp:base_blog_url>
+	<item>
+		<title>Home</title>
+		<link>https://www.crownedbyzohbug.com/home/</link>
+		<wp:post_id>101</wp:post_id>
+		<wp:post_type><![CDATA[page]]></wp:post_type>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_name><![CDATA[home]]></wp:post_name>
+		<content:encoded><![CDATA[<!-- wp:heading --><h2>Home</h2><!-- /wp:heading --><!-- wp:paragraph --><p>Welcome to Crowned by Zohbug — every queen deserves a crown.</p><!-- /wp:paragraph -->]]></content:encoded>
+		<wp:postmeta><wp:meta_key><![CDATA[_elementor_edit_mode]]></wp:meta_key><wp:meta_value><![CDATA[builder]]></wp:meta_value></wp:postmeta>
+	</item>
+	<item>
+		<title>Shop</title>
+		<link>https://www.crownedbyzohbug.com/shop/</link>
+		<wp:post_id>102</wp:post_id>
+		<wp:post_type><![CDATA[page]]></wp:post_type>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_name><![CDATA[shop]]></wp:post_name>
+		<content:encoded><![CDATA[<!-- wp:heading --><h2>Shop</h2><!-- /wp:heading --><!-- wp:paragraph --><p>Browse the full collection of premium human hair wigs.</p><!-- /wp:paragraph -->]]></content:encoded>
+		<wp:postmeta><wp:meta_key><![CDATA[_elementor_edit_mode]]></wp:meta_key><wp:meta_value><![CDATA[builder]]></wp:meta_value></wp:postmeta>
+	</item>
+	<item>
+		<title>About</title>
+		<link>https://www.crownedbyzohbug.com/about/</link>
+		<wp:post_id>103</wp:post_id>
+		<wp:post_type><![CDATA[page]]></wp:post_type>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_name><![CDATA[about]]></wp:post_name>
+		<content:encoded><![CDATA[<!-- wp:heading --><h2>About</h2><!-- /wp:heading --><!-- wp:paragraph --><p>Born in Lagos, made for queens everywhere.</p><!-- /wp:paragraph -->]]></content:encoded>
+		<wp:postmeta><wp:meta_key><![CDATA[_elementor_edit_mode]]></wp:meta_key><wp:meta_value><![CDATA[builder]]></wp:meta_value></wp:postmeta>
+	</item>
+	<item>
+		<title>Custom Orders</title>
+		<link>https://www.crownedbyzohbug.com/custom-orders/</link>
+		<wp:post_id>104</wp:post_id>
+		<wp:post_type><![CDATA[page]]></wp:post_type>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_name><![CDATA[custom-orders]]></wp:post_name>
+		<content:encoded><![CDATA[<!-- wp:heading --><h2>Custom Orders</h2><!-- /wp:heading --><!-- wp:paragraph --><p>Design a fully bespoke crown made to your brief.</p><!-- /wp:paragraph -->]]></content:encoded>
+		<wp:postmeta><wp:meta_key><![CDATA[_elementor_edit_mode]]></wp:meta_key><wp:meta_value><![CDATA[builder]]></wp:meta_value></wp:postmeta>
+	</item>
+	<item>
+		<title>Wig Care</title>
+		<link>https://www.crownedbyzohbug.com/wig-care/</link>
+		<wp:post_id>105</wp:post_id>
+		<wp:post_type><![CDATA[page]]></wp:post_type>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_name><![CDATA[wig-care]]></wp:post_name>
+		<content:encoded><![CDATA[<!-- wp:heading --><h2>Wig Care</h2><!-- /wp:heading --><!-- wp:paragraph --><p>Keep your crown reigning for years with expert care.</p><!-- /wp:paragraph -->]]></content:encoded>
+		<wp:postmeta><wp:meta_key><![CDATA[_elementor_edit_mode]]></wp:meta_key><wp:meta_value><![CDATA[builder]]></wp:meta_value></wp:postmeta>
+	</item>
+	<item>
+		<title>Lookbook</title>
+		<link>https://www.crownedbyzohbug.com/lookbook/</link>
+		<wp:post_id>106</wp:post_id>
+		<wp:post_type><![CDATA[page]]></wp:post_type>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_name><![CDATA[lookbook]]></wp:post_name>
+		<content:encoded><![CDATA[<!-- wp:heading --><h2>Lookbook</h2><!-- /wp:heading --><!-- wp:paragraph --><p>Crowns in the wild — real textures, real moments.</p><!-- /wp:paragraph -->]]></content:encoded>
+		<wp:postmeta><wp:meta_key><![CDATA[_elementor_edit_mode]]></wp:meta_key><wp:meta_value><![CDATA[builder]]></wp:meta_value></wp:postmeta>
+	</item>
+	<item>
+		<title>Reviews</title>
+		<link>https://www.crownedbyzohbug.com/reviews/</link>
+		<wp:post_id>107</wp:post_id>
+		<wp:post_type><![CDATA[page]]></wp:post_type>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_name><![CDATA[reviews]]></wp:post_name>
+		<content:encoded><![CDATA[<!-- wp:heading --><h2>Reviews</h2><!-- /wp:heading --><!-- wp:paragraph --><p>Verified reviews from queens around the world.</p><!-- /wp:paragraph -->]]></content:encoded>
+		<wp:postmeta><wp:meta_key><![CDATA[_elementor_edit_mode]]></wp:meta_key><wp:meta_value><![CDATA[builder]]></wp:meta_value></wp:postmeta>
+	</item>
+	<item>
+		<title>FAQs</title>
+		<link>https://www.crownedbyzohbug.com/faqs/</link>
+		<wp:post_id>108</wp:post_id>
+		<wp:post_type><![CDATA[page]]></wp:post_type>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_name><![CDATA[faqs]]></wp:post_name>
+		<content:encoded><![CDATA[<!-- wp:heading --><h2>FAQs</h2><!-- /wp:heading --><!-- wp:paragraph --><p>Answers to the questions queens ask most.</p><!-- /wp:paragraph -->]]></content:encoded>
+		<wp:postmeta><wp:meta_key><![CDATA[_elementor_edit_mode]]></wp:meta_key><wp:meta_value><![CDATA[builder]]></wp:meta_value></wp:postmeta>
+	</item>
+	<item>
+		<title>Contact</title>
+		<link>https://www.crownedbyzohbug.com/contact/</link>
+		<wp:post_id>109</wp:post_id>
+		<wp:post_type><![CDATA[page]]></wp:post_type>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_name><![CDATA[contact]]></wp:post_name>
+		<content:encoded><![CDATA[<!-- wp:heading --><h2>Contact</h2><!-- /wp:heading --><!-- wp:paragraph --><p>Talk to a stylist — we reply fast on WhatsApp.</p><!-- /wp:paragraph -->]]></content:encoded>
+		<wp:postmeta><wp:meta_key><![CDATA[_elementor_edit_mode]]></wp:meta_key><wp:meta_value><![CDATA[builder]]></wp:meta_value></wp:postmeta>
+	</item>
+	<item>
+		<title>The Sovereign</title>
+		<link>https://www.crownedbyzohbug.com/product/the-sovereign/</link>
+		<wp:post_id>110</wp:post_id>
+		<wp:post_type><![CDATA[product]]></wp:post_type>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_name><![CDATA[the-sovereign]]></wp:post_name>
+		<content:encoded><![CDATA[<p>Our signature 24-inch body wave frontal — flowing, full and unforgettable. Hand-knotted on HD transparent lace with a pre-plucked, bleached hairline.</p><p>100% unprocessed virgin human hair. Pre-plucked hairline with bleached knots. Double-drawn, cuticle-aligned. Can be bleached, dyed and heat-styled.</p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[Our signature 24-inch body wave frontal — flowing, full and unforgettable. Hand-knotted on HD transparent lace with a pre-plucked, bleached hairline.]]></excerpt:encoded>
+		<wp:postmeta><wp:meta_key><![CDATA[_regular_price]]></wp:meta_key><wp:meta_value><![CDATA[485000]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_price]]></wp:meta_key><wp:meta_value><![CDATA[485000]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_stock_status]]></wp:meta_key><wp:meta_value><![CDATA[instock]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_manage_stock]]></wp:meta_key><wp:meta_value><![CDATA[yes]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_stock]]></wp:meta_key><wp:meta_value><![CDATA[8]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_virtual]]></wp:meta_key><wp:meta_value><![CDATA[no]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_featured]]></wp:meta_key><wp:meta_value><![CDATA[yes]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[cbz_demo_image]]></wp:meta_key><wp:meta_value><![CDATA[https://www.crownedbyzohbug.com/wp-content/themes/crowned-by-zohbug-wp/assets/images/products/product-sovereign.jpg]]></wp:meta_value></wp:postmeta>
+	</item>
+	<item>
+		<title>The Monarch</title>
+		<link>https://www.crownedbyzohbug.com/product/the-monarch/</link>
+		<wp:post_id>111</wp:post_id>
+		<wp:post_type><![CDATA[product]]></wp:post_type>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_name><![CDATA[the-monarch]]></wp:post_name>
+		<content:encoded><![CDATA[<p>Glass-smooth straight closure wig with a flawless natural part. The HD lace closure melts into the skin undetectably.</p><p>100% unprocessed virgin human hair. Pre-plucked hairline with bleached knots. Double-drawn, cuticle-aligned. Can be bleached, dyed and heat-styled.</p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[Glass-smooth straight closure wig with a flawless natural part. The HD lace closure melts into the skin undetectably.]]></excerpt:encoded>
+		<wp:postmeta><wp:meta_key><![CDATA[_regular_price]]></wp:meta_key><wp:meta_value><![CDATA[320000]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_price]]></wp:meta_key><wp:meta_value><![CDATA[320000]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_stock_status]]></wp:meta_key><wp:meta_value><![CDATA[instock]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_manage_stock]]></wp:meta_key><wp:meta_value><![CDATA[yes]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_stock]]></wp:meta_key><wp:meta_value><![CDATA[8]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_virtual]]></wp:meta_key><wp:meta_value><![CDATA[no]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_featured]]></wp:meta_key><wp:meta_value><![CDATA[yes]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[cbz_demo_image]]></wp:meta_key><wp:meta_value><![CDATA[https://www.crownedbyzohbug.com/wp-content/themes/crowned-by-zohbug-wp/assets/images/products/product-monarch.jpg]]></wp:meta_value></wp:postmeta>
+	</item>
+	<item>
+		<title>Queen Aurelia</title>
+		<link>https://www.crownedbyzohbug.com/product/queen-aurelia/</link>
+		<wp:post_id>112</wp:post_id>
+		<wp:post_type><![CDATA[product]]></wp:post_type>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_name><![CDATA[queen-aurelia]]></wp:post_name>
+		<content:encoded><![CDATA[<p>Deep, defined ripples with a richness that turns every head. Versatile deep-side or middle part.</p><p>100% unprocessed virgin human hair. Pre-plucked hairline with bleached knots. Double-drawn, cuticle-aligned. Can be bleached, dyed and heat-styled.</p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[Deep, defined ripples with a richness that turns every head. Versatile deep-side or middle part.]]></excerpt:encoded>
+		<wp:postmeta><wp:meta_key><![CDATA[_regular_price]]></wp:meta_key><wp:meta_value><![CDATA[450000]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_price]]></wp:meta_key><wp:meta_value><![CDATA[450000]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_stock_status]]></wp:meta_key><wp:meta_value><![CDATA[instock]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_manage_stock]]></wp:meta_key><wp:meta_value><![CDATA[yes]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_stock]]></wp:meta_key><wp:meta_value><![CDATA[8]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_virtual]]></wp:meta_key><wp:meta_value><![CDATA[no]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_featured]]></wp:meta_key><wp:meta_value><![CDATA[yes]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[cbz_demo_image]]></wp:meta_key><wp:meta_value><![CDATA[https://www.crownedbyzohbug.com/wp-content/themes/crowned-by-zohbug-wp/assets/images/products/product-aurelia.jpg]]></wp:meta_value></wp:postmeta>
+	</item>
+	<item>
+		<title>The Duchess</title>
+		<link>https://www.crownedbyzohbug.com/product/the-duchess/</link>
+		<wp:post_id>113</wp:post_id>
+		<wp:post_type><![CDATA[product]]></wp:post_type>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_name><![CDATA[the-duchess]]></wp:post_name>
+		<content:encoded><![CDATA[<p>A chic glueless bob — install in under a minute with adjustable straps and combs. Beginner friendly.</p><p>100% unprocessed virgin human hair. Pre-plucked hairline with bleached knots. Double-drawn, cuticle-aligned. Can be bleached, dyed and heat-styled.</p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[A chic glueless bob — install in under a minute with adjustable straps and combs. Beginner friendly.]]></excerpt:encoded>
+		<wp:postmeta><wp:meta_key><![CDATA[_regular_price]]></wp:meta_key><wp:meta_value><![CDATA[195000]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_price]]></wp:meta_key><wp:meta_value><![CDATA[195000]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_stock_status]]></wp:meta_key><wp:meta_value><![CDATA[instock]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_manage_stock]]></wp:meta_key><wp:meta_value><![CDATA[yes]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_stock]]></wp:meta_key><wp:meta_value><![CDATA[8]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_virtual]]></wp:meta_key><wp:meta_value><![CDATA[no]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_featured]]></wp:meta_key><wp:meta_value><![CDATA[no]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[cbz_demo_image]]></wp:meta_key><wp:meta_value><![CDATA[https://www.crownedbyzohbug.com/wp-content/themes/crowned-by-zohbug-wp/assets/images/products/product-duchess.jpg]]></wp:meta_value></wp:postmeta>
+	</item>
+	<item>
+		<title>The Empress</title>
+		<link>https://www.crownedbyzohbug.com/product/the-empress/</link>
+		<wp:post_id>114</wp:post_id>
+		<wp:post_type><![CDATA[product]]></wp:post_type>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_name><![CDATA[the-empress]]></wp:post_name>
+		<content:encoded><![CDATA[<p>Bouncy, voluminous curls that spring back after every wash. A statement crown.</p><p>100% unprocessed virgin human hair. Pre-plucked hairline with bleached knots. Double-drawn, cuticle-aligned. Can be bleached, dyed and heat-styled.</p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[Bouncy, voluminous curls that spring back after every wash. A statement crown.]]></excerpt:encoded>
+		<wp:postmeta><wp:meta_key><![CDATA[_regular_price]]></wp:meta_key><wp:meta_value><![CDATA[410000]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_price]]></wp:meta_key><wp:meta_value><![CDATA[410000]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_stock_status]]></wp:meta_key><wp:meta_value><![CDATA[instock]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_manage_stock]]></wp:meta_key><wp:meta_value><![CDATA[yes]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_stock]]></wp:meta_key><wp:meta_value><![CDATA[8]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_virtual]]></wp:meta_key><wp:meta_value><![CDATA[no]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_featured]]></wp:meta_key><wp:meta_value><![CDATA[no]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[cbz_demo_image]]></wp:meta_key><wp:meta_value><![CDATA[https://www.crownedbyzohbug.com/wp-content/themes/crowned-by-zohbug-wp/assets/images/products/product-empress.jpg]]></wp:meta_value></wp:postmeta>
+	</item>
+	<item>
+		<title>The Regal</title>
+		<link>https://www.crownedbyzohbug.com/product/the-regal/</link>
+		<wp:post_id>115</wp:post_id>
+		<wp:post_type><![CDATA[product]]></wp:post_type>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_name><![CDATA[the-regal]]></wp:post_name>
+		<content:encoded><![CDATA[<p>Everyday elegance — a soft body wave closure unit that is effortless to maintain.</p><p>100% unprocessed virgin human hair. Pre-plucked hairline with bleached knots. Double-drawn, cuticle-aligned. Can be bleached, dyed and heat-styled.</p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[Everyday elegance — a soft body wave closure unit that is effortless to maintain.]]></excerpt:encoded>
+		<wp:postmeta><wp:meta_key><![CDATA[_regular_price]]></wp:meta_key><wp:meta_value><![CDATA[285000]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_price]]></wp:meta_key><wp:meta_value><![CDATA[285000]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_stock_status]]></wp:meta_key><wp:meta_value><![CDATA[instock]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_manage_stock]]></wp:meta_key><wp:meta_value><![CDATA[yes]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_stock]]></wp:meta_key><wp:meta_value><![CDATA[8]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_virtual]]></wp:meta_key><wp:meta_value><![CDATA[no]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_featured]]></wp:meta_key><wp:meta_value><![CDATA[no]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[cbz_demo_image]]></wp:meta_key><wp:meta_value><![CDATA[https://www.crownedbyzohbug.com/wp-content/themes/crowned-by-zohbug-wp/assets/images/products/product-regal.jpg]]></wp:meta_value></wp:postmeta>
+	</item>
+	<item>
+		<title>The Icon</title>
+		<link>https://www.crownedbyzohbug.com/product/the-icon/</link>
+		<wp:post_id>116</wp:post_id>
+		<wp:post_type><![CDATA[product]]></wp:post_type>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_name><![CDATA[the-icon]]></wp:post_name>
+		<content:encoded><![CDATA[<p>Floor-grazing glass straight frontal for maximum drama and presence.</p><p>100% unprocessed virgin human hair. Pre-plucked hairline with bleached knots. Double-drawn, cuticle-aligned. Can be bleached, dyed and heat-styled.</p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[Floor-grazing glass straight frontal for maximum drama and presence.]]></excerpt:encoded>
+		<wp:postmeta><wp:meta_key><![CDATA[_regular_price]]></wp:meta_key><wp:meta_value><![CDATA[540000]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_price]]></wp:meta_key><wp:meta_value><![CDATA[540000]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_stock_status]]></wp:meta_key><wp:meta_value><![CDATA[instock]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_manage_stock]]></wp:meta_key><wp:meta_value><![CDATA[yes]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_stock]]></wp:meta_key><wp:meta_value><![CDATA[8]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_virtual]]></wp:meta_key><wp:meta_value><![CDATA[no]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_featured]]></wp:meta_key><wp:meta_value><![CDATA[no]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[cbz_demo_image]]></wp:meta_key><wp:meta_value><![CDATA[https://www.crownedbyzohbug.com/wp-content/themes/crowned-by-zohbug-wp/assets/images/products/product-icon.jpg]]></wp:meta_value></wp:postmeta>
+	</item>
+	<item>
+		<title>The Infinity</title>
+		<link>https://www.crownedbyzohbug.com/product/the-infinity/</link>
+		<wp:post_id>117</wp:post_id>
+		<wp:post_type><![CDATA[product]]></wp:post_type>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_name><![CDATA[the-infinity]]></wp:post_name>
+		<content:encoded><![CDATA[<p>Glueless deep waves with a pre-cut HD lace — ready to wear straight out of the box.</p><p>100% unprocessed virgin human hair. Pre-plucked hairline with bleached knots. Double-drawn, cuticle-aligned. Can be bleached, dyed and heat-styled.</p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[Glueless deep waves with a pre-cut HD lace — ready to wear straight out of the box.]]></excerpt:encoded>
+		<wp:postmeta><wp:meta_key><![CDATA[_regular_price]]></wp:meta_key><wp:meta_value><![CDATA[365000]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_price]]></wp:meta_key><wp:meta_value><![CDATA[365000]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_stock_status]]></wp:meta_key><wp:meta_value><![CDATA[instock]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_manage_stock]]></wp:meta_key><wp:meta_value><![CDATA[yes]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_stock]]></wp:meta_key><wp:meta_value><![CDATA[8]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_virtual]]></wp:meta_key><wp:meta_value><![CDATA[no]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_featured]]></wp:meta_key><wp:meta_value><![CDATA[no]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[cbz_demo_image]]></wp:meta_key><wp:meta_value><![CDATA[https://www.crownedbyzohbug.com/wp-content/themes/crowned-by-zohbug-wp/assets/images/products/product-infinity.jpg]]></wp:meta_value></wp:postmeta>
+	</item>
+	<item>
+		<title>The Crown Jewel</title>
+		<link>https://www.crownedbyzohbug.com/product/the-crown-jewel/</link>
+		<wp:post_id>118</wp:post_id>
+		<wp:post_type><![CDATA[product]]></wp:post_type>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_name><![CDATA[the-crown-jewel]]></wp:post_name>
+		<content:encoded><![CDATA[<p>Our longest, most opulent frontal — 30 inches of double-drawn body wave. The ultimate statement.</p><p>100% unprocessed virgin human hair. Pre-plucked hairline with bleached knots. Double-drawn, cuticle-aligned. Can be bleached, dyed and heat-styled.</p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[Our longest, most opulent frontal — 30 inches of double-drawn body wave. The ultimate statement.]]></excerpt:encoded>
+		<wp:postmeta><wp:meta_key><![CDATA[_regular_price]]></wp:meta_key><wp:meta_value><![CDATA[620000]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_price]]></wp:meta_key><wp:meta_value><![CDATA[620000]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_stock_status]]></wp:meta_key><wp:meta_value><![CDATA[instock]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_manage_stock]]></wp:meta_key><wp:meta_value><![CDATA[yes]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_stock]]></wp:meta_key><wp:meta_value><![CDATA[8]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_virtual]]></wp:meta_key><wp:meta_value><![CDATA[no]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_featured]]></wp:meta_key><wp:meta_value><![CDATA[yes]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[cbz_demo_image]]></wp:meta_key><wp:meta_value><![CDATA[https://www.crownedbyzohbug.com/wp-content/themes/crowned-by-zohbug-wp/assets/images/products/product-crown-jewel.jpg]]></wp:meta_value></wp:postmeta>
+	</item>
+	<item>
+		<title>The Bridal Crown</title>
+		<link>https://www.crownedbyzohbug.com/product/the-bridal-crown/</link>
+		<wp:post_id>119</wp:post_id>
+		<wp:post_type><![CDATA[product]]></wp:post_type>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_name><![CDATA[the-bridal-crown]]></wp:post_name>
+		<content:encoded><![CDATA[<p>Crafted for your aisle moment — custom-ready bridal unit with consultation included.</p><p>100% unprocessed virgin human hair. Pre-plucked hairline with bleached knots. Double-drawn, cuticle-aligned. Can be bleached, dyed and heat-styled.</p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[Crafted for your aisle moment — custom-ready bridal unit with consultation included.]]></excerpt:encoded>
+		<wp:postmeta><wp:meta_key><![CDATA[_regular_price]]></wp:meta_key><wp:meta_value><![CDATA[475000]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_price]]></wp:meta_key><wp:meta_value><![CDATA[475000]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_stock_status]]></wp:meta_key><wp:meta_value><![CDATA[instock]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_manage_stock]]></wp:meta_key><wp:meta_value><![CDATA[yes]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_stock]]></wp:meta_key><wp:meta_value><![CDATA[8]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_virtual]]></wp:meta_key><wp:meta_value><![CDATA[no]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_featured]]></wp:meta_key><wp:meta_value><![CDATA[no]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[cbz_demo_image]]></wp:meta_key><wp:meta_value><![CDATA[https://www.crownedbyzohbug.com/wp-content/themes/crowned-by-zohbug-wp/assets/images/products/product-bridal.jpg]]></wp:meta_value></wp:postmeta>
+	</item>
+</channel>
+</rss>

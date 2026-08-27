@@ -1,0 +1,1140 @@
+# Translation template for Crowned by Zohbug theme
+msgid ""
+msgstr ""
+"Project-Id-Version: Crowned by Zohbug 1.0.0\n"
+"Report-Msgid-Bugs-To: hello@crownedbyzohbug.com\n"
+"POT-Creation-Date: 2026-08-27 12:06+00:00\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: footer.php:16
+msgid " Zohbug"
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-base.php:117
+msgid "%s button label"
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-base.php:125
+msgid "%s button link"
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-base.php:133
+msgid "%s button style"
+msgstr ""
+
+#: comments.php:20
+msgid "%s Review"
+msgstr ""
+
+#: front-page.php:30
+#: inc/widgets/class-cbz-widget-hero.php:60
+msgid "100% virgin hair"
+msgstr ""
+
+#: front-page.php:32
+#: inc/widgets/class-cbz-widget-hero.php:62
+msgid "24-hour dispatch"
+msgstr ""
+
+#: inc/forms.php:74
+msgid "[Crowned by Zohbug] Contact from %s"
+msgstr ""
+
+#: front-page.php:130
+msgid "A bespoke custom wig on a mannequin in the Crowned by Zohbug studio"
+msgstr ""
+
+#: front-page.php:18
+msgid "A queen wearing a luxurious body wave wig from Crowned by Zohbug"
+msgstr ""
+
+#: footer.php:69
+#: header.php:68
+msgid "About"
+msgstr ""
+
+#: footer.php:93
+msgid "Accepted payment methods"
+msgstr ""
+
+#: footer.php:76
+#: header.php:79
+msgid "Account"
+msgstr ""
+
+#: inc/plugins.php:36
+msgid "Adds the shop, cart, checkout and payments."
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-heading.php:37
+msgid "Alignment"
+msgstr ""
+
+#: footer.php:60
+msgid "All Wigs"
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-announcement.php:36
+msgid "Announcement"
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-announcement.php:22
+msgid "Announcement Bar"
+msgstr ""
+
+#: inc/chat.php:75
+msgid "Announcement bar text"
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-faq.php:36
+msgid "Answer"
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-contact.php:45
+msgid "Atelier address"
+msgstr ""
+
+#: front-page.php:43
+#: inc/widgets/class-cbz-widget-values.php:70
+#: inc/widgets/class-cbz-widget-values.php:90
+msgid "Authentic Virgin Hair"
+msgstr ""
+
+#: 404.php:22
+msgid "Back Home"
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-split.php:52
+msgid "Background"
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-cta.php:34
+#: inc/widgets/class-cbz-widget-hero.php:38
+msgid "Background image"
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-hero.php:52
+msgid "Badge"
+msgstr ""
+
+#: front-page.php:162
+#: inc/widgets/class-cbz-widget-newsletter.php:33
+msgid "Be first to see new drops, private sales and care tips — enjoy 10% off your first order with code CROWN10."
+msgstr ""
+
+#: front-page.php:134
+msgid "Bespoke Atelier"
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-product-grid.php:68
+msgid "Best sellers"
+msgstr ""
+
+#: inc/template-functions.php:162
+msgid "Blog"
+msgstr ""
+
+#: front-page.php:115
+#: inc/widgets/class-cbz-widget-split.php:64
+msgid "Born in Lagos.<br>Made for <em>Queens</em> everywhere."
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-values.php:36
+msgid "Brand Values"
+msgstr ""
+
+#: inc/template-functions.php:152
+#: single.php:19
+#: woocommerce.php:21
+msgid "Breadcrumb"
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-split.php:76
+msgid "Bullet"
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-split.php:56
+msgid "Burgundy band"
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-chat.php:52
+#: inc/widgets/class-cbz-widget-newsletter.php:37
+msgid "Button label"
+msgstr ""
+
+#: footer.php:16
+msgid "by"
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-cta.php:30
+msgid "Call to Action"
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-lookbook.php:38
+msgid "Caption"
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-lookbook.php:37
+msgid "Category tag"
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-values.php:22
+msgid "CBZ Brand Values"
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-cta.php:22
+msgid "CBZ Call to Action"
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-contact.php:22
+msgid "CBZ Contact"
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-faq.php:22
+msgid "CBZ FAQ Accordion"
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-hero.php:22
+msgid "CBZ Hero"
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-split.php:22
+msgid "CBZ Image + Text"
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-lookbook.php:22
+msgid "CBZ Lookbook Gallery"
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-newsletter.php:23
+msgid "CBZ Newsletter"
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-product-grid.php:22
+msgid "CBZ Product Grid"
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-reviews.php:22
+msgid "CBZ Reviews"
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-heading.php:22
+msgid "CBZ Section Heading"
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-social.php:22
+msgid "CBZ Social Icons"
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-heading.php:40
+msgid "Center"
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-chat.php:54
+msgid "Chat with a Stylist"
+msgstr ""
+
+#: inc/chat.php:112
+msgid "Chat with us on WhatsApp"
+msgstr ""
+
+#: front-page.php:136
+msgid "Choose your texture, length, density, lace and colour — add plucked hairlines, bleached knots or a custom shade matched to your inspiration photos. We quote within 24 hours and deliver in 7–14 days."
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-product-grid.php:81
+msgid "Comma-separated IDs (used with \"Manual selection\")."
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-chat.php:36
+msgid "Concierge Chat"
+msgstr ""
+
+#: footer.php:72
+#: inc/widgets/class-cbz-widget-contact.php:30
+msgid "Contact"
+msgstr ""
+
+#: inc/forms.php:59
+msgid "Contact from %1$s <%2$s>"
+msgstr ""
+
+#: front-page.php:135
+msgid "Craft a Crown That's <em>Uniquely Yours</em>"
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-split.php:57
+msgid "Cream band"
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-values.php:59
+msgid "Crown"
+msgstr ""
+
+#: inc/chat.php:27
+#: inc/widgets/class-cbz-widget-chat.php:22
+msgid "Crown Concierge Chat"
+msgstr ""
+
+#: footer.php:16
+msgid "Crowned "
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-reviews.php:32
+msgid "Crowned &amp; Adored"
+msgstr ""
+
+#: inc/elementor.php:29
+msgid "Crowned by Zohbug"
+msgstr ""
+
+#: front-page.php:116
+msgid "Crowned by Zohbug began with one belief: every woman deserves to feel regal without compromise. Every unit is hand-knotted by skilled artisans, quality-checked strand by strand, and finished to a standard we'd proudly wear ourselves."
+msgstr ""
+
+#: footer.php:88
+msgid "Crowned by Zohbug. All Rights Reserved."
+msgstr ""
+
+#: front-page.php:66
+#: inc/widgets/class-cbz-widget-heading.php:32
+#: inc/widgets/class-cbz-widget-product-grid.php:57
+msgid "Crowned Favourites"
+msgstr ""
+
+#: inc/forms.php:26
+msgid "Crowned Messages"
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-lookbook.php:32
+msgid "Crowns in the Wild"
+msgstr ""
+
+#: header.php:66
+msgid "Custom Orders"
+msgstr ""
+
+#: footer.php:62
+msgid "Custom Wigs"
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-base.php:139
+msgid "Dark outline"
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-reviews.php:37
+msgid "Date"
+msgstr ""
+
+#: front-page.php:27
+#: inc/widgets/class-cbz-widget-hero.php:49
+msgid "Design a Custom Crown"
+msgstr ""
+
+#: inc/template-functions.php:80
+#: inc/widgets/class-cbz-widget-announcement.php:81
+msgid "Dismiss announcement"
+msgstr ""
+
+#: inc/plugins.php:103
+msgid "Dismiss this notice"
+msgstr ""
+
+#: front-page.php:43
+#: inc/widgets/class-cbz-widget-values.php:91
+msgid "Double-drawn, cuticle-aligned human hair with zero synthetic blends — full from root to tip."
+msgstr ""
+
+#: page.php:34
+msgid "Edit this page"
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-contact.php:44
+#: inc/widgets/class-cbz-widget-contact.php:72
+#: inc/widgets/class-cbz-widget-contact.php:96
+#: inc/widgets/class-cbz-widget-social.php:51
+msgid "Email"
+msgstr ""
+
+#: front-page.php:164
+#: inc/widgets/class-cbz-widget-newsletter.php:61
+msgid "Email address"
+msgstr ""
+
+#: inc/chat.php:42
+msgid "Enable concierge chat widget"
+msgstr ""
+
+#: inc/plugins.php:43
+msgid "Enables Theme Builder headers/footers and the template kit."
+msgstr ""
+
+#: 404.php:18
+msgid "Error 404"
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-lookbook.php:33
+msgid "Every look is shoppable — tap a tile to meet the crown behind it."
+msgstr ""
+
+#: footer.php:18
+msgid "Every Queen Deserves a Crown."
+msgstr ""
+
+#: front-page.php:23
+#: inc/widgets/class-cbz-widget-hero.php:45
+msgid "Every Queen<br>Deserves a <em>Crown</em>"
+msgstr ""
+
+#: footer.php:50
+msgid "Explore"
+msgstr ""
+
+#: front-page.php:119
+msgid "Explore the Lookbook"
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-base.php:59
+msgid "Eyebrow / kicker"
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-product-grid.php:46
+#: inc/widgets/class-cbz-widget-values.php:42
+msgid "Eyebrow label"
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-social.php:49
+msgid "Facebook"
+msgstr ""
+
+#: footer.php:71
+#: inc/widgets/class-cbz-widget-faq.php:30
+msgid "FAQs"
+msgstr ""
+
+#: front-page.php:45
+#: inc/widgets/class-cbz-widget-values.php:100
+msgid "Fast, Insured Delivery"
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-product-grid.php:67
+msgid "Featured products"
+msgstr ""
+
+#: inc/setup.php:51
+msgid "Footer Menu"
+msgstr ""
+
+#: footer.php:41
+msgid "Footer navigation"
+msgstr ""
+
+#: front-page.php:150
+#: inc/widgets/class-cbz-widget-cta.php:41
+msgid "Free Lagos delivery on orders over ₦300,000 · Worldwide DHL shipping available."
+msgstr ""
+
+#: inc/chat.php:68
+#: inc/template-functions.php:65
+#: inc/widgets/class-cbz-widget-announcement.php:44
+msgid "Free shipping on selected orders"
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-faq.php:32
+msgid "Frequently Asked <em>Questions</em>"
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-contact.php:92
+msgid "Full name"
+msgstr ""
+
+#: inc/chat.php:59
+msgid "Full wa.me link, e.g. https://wa.me/2348012345678"
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-chat.php:45
+msgid "Full wa.me link. Used for the \"Talk to a stylist\" hand-off."
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-values.php:56
+msgid "Gem (HD lace)"
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-base.php:136
+msgid "Gold (primary)"
+msgstr ""
+
+#: front-page.php:22
+#: inc/widgets/class-cbz-widget-hero.php:44
+msgid "Hand-finished in Lagos · Worn worldwide"
+msgstr ""
+
+#: front-page.php:31
+#: inc/widgets/class-cbz-widget-hero.php:61
+msgid "HD invisible lace"
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-heading.php:30
+msgid "Heading"
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-hero.php:45
+msgid "Headline"
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-values.php:60
+msgid "Heart"
+msgstr ""
+
+#: inc/chat.php:109
+#: inc/widgets/class-cbz-widget-chat.php:64
+msgid "Hello Crowned by Zohbug 👑"
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-faq.php:31
+msgid "Help Centre"
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-hero.php:32
+msgid "Hero"
+msgstr ""
+
+#: inc/template-functions.php:152
+#: single.php:21
+#: woocommerce.php:23
+msgid "Home"
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-faq.php:54
+msgid "How long does delivery take?"
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-values.php:52
+msgid "Icon name"
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-lookbook.php:36
+#: inc/widgets/class-cbz-widget-split.php:35
+msgid "Image"
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-split.php:43
+msgid "Image on the right"
+msgstr ""
+
+#: inc/plugins.php:50
+msgid "Imports the demo pages and the Elementor template kit."
+msgstr ""
+
+#: footer.php:67
+msgid "Information"
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-newsletter.php:45
+msgid "Input placeholder"
+msgstr ""
+
+#: front-page.php:110
+msgid "Inside the Crowned by Zohbug atelier — a wig maker hand-finishing a lace frontal"
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-social.php:47
+msgid "Instagram"
+msgstr ""
+
+#: inc/plugins.php:94
+msgid "Install / Activate"
+msgstr ""
+
+#: front-page.php:44
+#: inc/widgets/class-cbz-widget-values.php:95
+msgid "Invisible HD Lace"
+msgstr ""
+
+#: front-page.php:161
+#: inc/widgets/class-cbz-widget-newsletter.php:32
+msgid "Join the Crown Club"
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-faq.php:55
+msgid "Lagos: same/next business day. Nationwide: 2–5 days. International via DHL: 5–10 days, fully tracked and insured."
+msgstr ""
+
+#: comments.php:45
+msgid "Leave a Review"
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-heading.php:41
+msgid "Left"
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-base.php:138
+msgid "Light"
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-lookbook.php:47
+#: inc/widgets/class-cbz-widget-social.php:56
+msgid "Link"
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-announcement.php:51
+msgid "Link label"
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-announcement.php:60
+msgid "Link URL"
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-reviews.php:36
+msgid "Location"
+msgstr ""
+
+#: footer.php:63
+#: header.php:65
+#: inc/widgets/class-cbz-widget-lookbook.php:30
+msgid "Lookbook"
+msgstr ""
+
+#: header.php:47
+msgid "Main navigation"
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-product-grid.php:71
+msgid "Manual selection"
+msgstr ""
+
+#: front-page.php:118
+#: inc/widgets/class-cbz-widget-split.php:88
+msgid "Meet the Atelier"
+msgstr ""
+
+#: inc/forms.php:25
+#: inc/widgets/class-cbz-widget-announcement.php:42
+#: inc/widgets/class-cbz-widget-contact.php:101
+msgid "Message"
+msgstr ""
+
+#: inc/forms.php:124
+msgid "Message received — we'll reply within one business day."
+msgstr ""
+
+#: inc/forms.php:24
+msgid "Messages"
+msgstr ""
+
+#: header.php:97
+msgid "Mobile navigation"
+msgstr ""
+
+#: footer.php:79
+msgid "My Account"
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-reviews.php:35
+msgid "Name"
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-social.php:44
+msgid "Network"
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-product-grid.php:69
+msgid "Newest arrivals"
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-newsletter.php:31
+msgid "Newsletter"
+msgstr ""
+
+#: inc/forms.php:102
+msgid "Newsletter signup: %s"
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-product-grid.php:143
+msgid "No products found."
+msgstr ""
+
+#: search.php:49
+msgid "No results found"
+msgstr ""
+
+#: archive.php:46
+msgid "Nothing found"
+msgstr ""
+
+#: index.php:59
+msgid "Nothing here yet."
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-product-grid.php:70
+msgid "On sale"
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-faq.php:40
+msgid "Open by default"
+msgstr ""
+
+#: header.php:31
+msgid "Open menu"
+msgstr ""
+
+#: header.php:86
+msgid "Open shopping bag"
+msgstr ""
+
+#: front-page.php:67
+msgid "Our most-loved units — each one hand-finished, quality-checked and ready to reign."
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-heading.php:33
+msgid "Our most-loved units — hand-finished and ready to reign."
+msgstr ""
+
+#: front-page.php:114
+#: inc/widgets/class-cbz-widget-split.php:63
+msgid "Our Story"
+msgstr ""
+
+#: page.php:30
+#: single.php:38
+msgid "Pages:"
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-split.php:69
+msgid "Paragraphs"
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-base.php:137
+msgid "Pink"
+msgstr ""
+
+#: inc/forms.php:124
+msgid "Please check your details and try again."
+msgstr ""
+
+#: footer.php:89
+msgid "Policies"
+msgstr ""
+
+#: inc/plugins.php:29
+msgid "Powers the drag-and-drop page builder and Crowned widget library."
+msgstr ""
+
+#: front-page.php:44
+msgid "Pre-plucked hairlines with bleached knots that melt into every skin tone — undetectable, always."
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-values.php:96
+msgid "Pre-plucked hairlines with bleached knots that melt into every skin tone."
+msgstr ""
+
+#: footer.php:19
+msgid "Premium ready-to-wear human hair wigs, hand-finished in Lagos and delivered to queens worldwide."
+msgstr ""
+
+#: front-page.php:24
+#: inc/widgets/class-cbz-widget-hero.php:46
+msgid "Premium virgin human hair wigs — HD lace frontals, closures and glueless units crafted to melt invisibly and last for years."
+msgstr ""
+
+#: inc/setup.php:50
+msgid "Primary Menu"
+msgstr ""
+
+#: footer.php:90
+msgid "Privacy Policy"
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-product-grid.php:40
+msgid "Product Grid"
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-product-grid.php:80
+msgid "Product IDs"
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-product-grid.php:90
+msgid "Products to show"
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-social.php:61
+msgid "Profiles"
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-reviews.php:31
+msgid "Queen Testimonials"
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-faq.php:35
+msgid "Question"
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-faq.php:49
+msgid "Questions"
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-reviews.php:94
+msgid "Rated %s out of 5"
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-reviews.php:41
+msgid "Rating"
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-reviews.php:74
+msgid "Read all reviews"
+msgstr ""
+
+#: index.php:39
+#: template-parts/content-card.php:18
+msgid "Read more"
+msgstr ""
+
+#: front-page.php:148
+#: inc/widgets/class-cbz-widget-cta.php:39
+msgid "Ready to reign?"
+msgstr ""
+
+#: inc/plugins.php:90
+msgid "Required"
+msgstr ""
+
+#: search.php:19
+msgid "Results for “%s”"
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-reviews.php:48
+msgid "Review"
+msgstr ""
+
+#: footer.php:81
+#: inc/widgets/class-cbz-widget-reviews.php:30
+msgid "Reviews"
+msgstr ""
+
+#: inc/template-functions.php:123
+msgid "Sale"
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-values.php:101
+msgid "Same-day dispatch in Lagos, 2–5 days nationwide and DHL worldwide."
+msgstr ""
+
+#: front-page.php:45
+msgid "Same/next-day dispatch in Lagos, 2–5 days nationwide and DHL worldwide, fully trackable."
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-values.php:58
+msgid "Scissors (bespoke)"
+msgstr ""
+
+#: search.php:15
+#: searchform.php:13
+msgid "Search"
+msgstr ""
+
+#: searchform.php:11
+msgid "Search crowns, journals…"
+msgstr ""
+
+#: searchform.php:10
+msgid "Search for:"
+msgstr ""
+
+#: header.php:75
+msgid "Search products"
+msgstr ""
+
+#: inc/forms.php:44
+msgid "Security check failed. Please go back and try again."
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-contact.php:85
+msgid "Send a Message"
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-contact.php:104
+msgid "Send Message"
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-values.php:55
+msgid "Shield (authentic)"
+msgstr ""
+
+#: footer.php:57
+#: header.php:63
+msgid "Shop"
+msgstr ""
+
+#: front-page.php:152
+#: header.php:92
+#: inc/widgets/class-cbz-widget-cta.php:42
+msgid "Shop Now"
+msgstr ""
+
+#: inc/setup.php:66
+msgid "Shop Sidebar"
+msgstr ""
+
+#: 404.php:24
+#: front-page.php:26
+#: inc/widgets/class-cbz-widget-hero.php:48
+#: search.php:52
+msgid "Shop the Collection"
+msgstr ""
+
+#: inc/template-functions.php:66
+#: inc/widgets/class-cbz-widget-announcement.php:53
+msgid "Shop the Crown Collection"
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-lookbook.php:103
+msgid "Shop this look →"
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-product-grid.php:64
+msgid "Show"
+msgstr ""
+
+#: inc/setup.php:68
+msgid "Shown on the WooCommerce shop / archive pages."
+msgstr ""
+
+#: header.php:20
+msgid "Skip to content"
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-social.php:30
+msgid "Social Links"
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-split.php:30
+msgid "Split Section"
+msgstr ""
+
+#: front-page.php:137
+msgid "Start Your Custom Order"
+msgstr ""
+
+#: inc/template-functions.php:73
+#: inc/widgets/class-cbz-widget-announcement.php:73
+msgid "Store announcement"
+msgstr ""
+
+#: front-page.php:166
+#: inc/widgets/class-cbz-widget-newsletter.php:39
+msgid "Subscribe"
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-base.php:98
+msgid "Subtext"
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-contact.php:32
+msgid "Talk to a <em>Stylist</em>"
+msgstr ""
+
+#: front-page.php:153
+#: inc/widgets/class-cbz-widget-cta.php:43
+msgid "Talk to a Stylist"
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-lookbook.php:42
+msgid "Tall tile"
+msgstr ""
+
+#: footer.php:91
+msgid "Terms & Conditions"
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-reviews.php:62
+msgid "Testimonials"
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-values.php:76
+msgid "Text"
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-contact.php:79
+msgid "The Atelier"
+msgstr ""
+
+#: archive.php:16
+#: index.php:15
+msgid "The Journal"
+msgstr ""
+
+#: index.php:60
+msgid "The journal is coming soon — check back for crown care notes and styling stories."
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-lookbook.php:31
+msgid "The Lookbook"
+msgstr ""
+
+#: 404.php:20
+msgid "The page you're looking for may have moved or sold out. Let's get you back to something beautiful."
+msgstr ""
+
+#: front-page.php:65
+#: inc/widgets/class-cbz-widget-heading.php:31
+#: inc/widgets/class-cbz-widget-product-grid.php:48
+msgid "The Royal Collection"
+msgstr ""
+
+#: 404.php:19
+msgid "This crown seems to have left the court."
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-split.php:80
+msgid "Tick list"
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-social.php:48
+msgid "TikTok"
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-lookbook.php:52
+msgid "Tiles"
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-base.php:78
+#: inc/widgets/class-cbz-widget-product-grid.php:55
+#: inc/widgets/class-cbz-widget-values.php:68
+msgid "Title"
+msgstr ""
+
+#: inc/plugins.php:84
+msgid "To get the full designer-editable experience, install the recommended plugins. Elementor powers the page builder; WooCommerce adds the shop."
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-split.php:55
+msgid "Transparent / dark"
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-values.php:57
+msgid "Truck (delivery)"
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-hero.php:56
+msgid "Trust badges"
+msgstr ""
+
+#: archive.php:47
+msgid "Try a different archive or browse the shop."
+msgstr ""
+
+#: search.php:50
+msgid "Try a different search, or browse our crowns instead."
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-faq.php:60
+msgid "Unworn units may be returned within 3 days with the lace uncut and intact. Custom orders are final sale."
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-values.php:84
+msgid "Values"
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-reviews.php:102
+#: inc/widgets/class-cbz-widget-reviews.php:52
+msgid "Verified purchase"
+msgstr ""
+
+#: inc/template-functions.php:128
+#: inc/template-functions.php:139
+#: woocommerce/content-product.php:34
+msgid "View"
+msgstr ""
+
+#: front-page.php:92
+msgid "View all crowns"
+msgstr ""
+
+#: front-page.php:99
+msgid "View the Collection"
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-contact.php:31
+msgid "We"
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-contact.php:33
+msgid "We reply fast — usually within the hour on business days."
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-contact.php:86
+msgid "We reply within one business day."
+msgstr ""
+
+#: inc/plugins.php:81
+msgid "Welcome to Crowned by Zohbug"
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-faq.php:59
+msgid "What is your return policy?"
+msgstr ""
+
+#: footer.php:34
+#: inc/widgets/class-cbz-widget-social.php:50
+msgid "WhatsApp"
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-contact.php:65
+msgid "WhatsApp (fastest)"
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-contact.php:43
+msgid "WhatsApp display"
+msgstr ""
+
+#: inc/chat.php:58
+#: inc/widgets/class-cbz-widget-chat.php:42
+#: inc/widgets/class-cbz-widget-contact.php:38
+msgid "WhatsApp link"
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-values.php:44
+msgid "Why Crowned by Zohbug"
+msgstr ""
+
+#: footer.php:70
+#: header.php:67
+msgid "Wig Care"
+msgstr ""
+
+#: index.php:17
+msgid "Wig care notes, styling ideas and stories from the atelier."
+msgstr ""
+
+#: header.php:82
+msgid "Wishlist"
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-product-grid.php:103
+msgid "WooCommerce is required for this widget."
+msgstr ""
+
+#: inc/widgets/class-cbz-widget-base.php:81
+msgid "Wrap words in &lt;em&gt;…&lt;/em&gt; for a gold italic highlight."
+msgstr ""
+
+#: inc/woocommerce.php:83
+msgid "You May Also Love"
+msgstr ""
+
+#: front-page.php:149
+#: inc/widgets/class-cbz-widget-cta.php:40
+msgid "Your Crown is Waiting"
+msgstr ""
+
+#: front-page.php:165
+#: inc/widgets/class-cbz-widget-newsletter.php:47
+msgid "Your email address"
+msgstr ""
+
+#: comments.php:47
+msgid "Your review"
+msgstr ""

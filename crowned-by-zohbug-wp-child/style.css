@@ -1,0 +1,23 @@
+/*
+Theme Name: Crowned by Zohbug Child
+Theme URI: https://www.crownedbyzohbug.com/
+Description: Child theme for Crowned by Zohbug. Add your customisations here so they survive parent-theme updates. Activate this child theme and keep all edits in this folder.
+Author: Crowned by Zohbug
+Author URI: https://www.crownedbyzohbug.com/
+Template: crowned-by-zohbug-wp
+Version: 1.0.0
+Requires at least: 6.0
+Tested up to: 6.7
+Requires PHP: 7.4
+Text Domain: crowned-by-zohbug-wp-child
+*/
+
+/* ==========================================================================
+   Custom styles go below. The parent design system loads automatically.
+   ========================================================================== */
+
+/* Example: tweak the primary gold
+:root {
+  --color-gold-500: #D6A84F;
+}
+*/

@@ -26,8 +26,8 @@ function cbz_register_elementor_categories( $elements_manager ) {
 	$elements_manager->add_category(
 		'cbz',
 		array(
-			'title' => __( 'Crowned by Zohbug', 'crowned-by-zohbug' ),
-			'icon'  => 'fa fa-crown',
+			'title' => __( 'Crowned by Zohbug', 'crowned-by-zohbug-wp' ),
+			'icon'  => 'eicon-star',
 		)
 	);
 }
@@ -48,18 +48,41 @@ function cbz_register_elementor_kit() {
 add_action( 'init', 'cbz_register_elementor_kit' );
 
 /**
- * Register our custom Elementor widgets.
+ * Register our custom Elementor widgets. All class files live in
+ * inc/widgets and are auto-discovered so designers get the full library
+ * the moment Elementor is active.
  */
 function cbz_register_widgets( $widgets_manager ) {
-	require_once CBZ_THEME_DIR . '/inc/widgets/class-cbz-widget-announcement.php';
-	require_once CBZ_THEME_DIR . '/inc/widgets/class-cbz-widget-product-grid.php';
-	require_once CBZ_THEME_DIR . '/inc/widgets/class-cbz-widget-chat.php';
-	require_once CBZ_THEME_DIR . '/inc/widgets/class-cbz-widget-values.php';
+	$widget_dir = CBZ_THEME_DIR . '/inc/widgets/';
 
-	$widgets_manager->register( new \CBZ_Widget_Announcement() );
-	$widgets_manager->register( new \CBZ_Widget_Product_Grid() );
-	$widgets_manager->register( new \CBZ_Widget_Chat() );
-	$widgets_manager->register( new \CBZ_Widget_Values() );
+	require_once $widget_dir . 'class-cbz-widget-base.php';
+
+	$map = array(
+		'class-cbz-widget-announcement.php'  => 'CBZ_Widget_Announcement',
+		'class-cbz-widget-hero.php'          => 'CBZ_Widget_Hero',
+		'class-cbz-widget-heading.php'       => 'CBZ_Widget_Heading',
+		'class-cbz-widget-values.php'        => 'CBZ_Widget_Values',
+		'class-cbz-widget-product-grid.php'  => 'CBZ_Widget_Product_Grid',
+		'class-cbz-widget-lookbook.php'      => 'CBZ_Widget_Lookbook',
+		'class-cbz-widget-reviews.php'       => 'CBZ_Widget_Reviews',
+		'class-cbz-widget-split.php'         => 'CBZ_Widget_Split',
+		'class-cbz-widget-cta.php'           => 'CBZ_Widget_Cta',
+		'class-cbz-widget-newsletter.php'    => 'CBZ_Widget_Newsletter',
+		'class-cbz-widget-social.php'        => 'CBZ_Widget_Social',
+		'class-cbz-widget-faq.php'           => 'CBZ_Widget_Faq',
+		'class-cbz-widget-contact.php'       => 'CBZ_Widget_Contact',
+		'class-cbz-widget-chat.php'          => 'CBZ_Widget_Chat',
+	);
+
+	foreach ( $map as $file => $class ) {
+		$path = $widget_dir . $file;
+		if ( file_exists( $path ) ) {
+			require_once $path;
+			if ( class_exists( $class ) ) {
+				$widgets_manager->register( new $class() );
+			}
+		}
+	}
 }
 add_action( 'elementor/widgets/register', 'cbz_register_widgets' );
 

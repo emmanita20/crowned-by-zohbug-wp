@@ -31,7 +31,7 @@ if ( $product ) :
 		<div class="product-card__body">
 			<h3 class="product-card__title"><a href="<?php the_permalink(); ?>"><?php the_title(); ?></a></h3>
 			<div class="product-card__price"><?php echo $product->get_price_html(); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></div>
-			<a class="btn btn--gold btn--sm product-card__cta" href="<?php the_permalink(); ?>"><?php esc_html_e( 'View', 'crowned-by-zohbug' ); ?></a>
+			<a class="btn btn--gold btn--sm product-card__cta" href="<?php the_permalink(); ?>"><?php esc_html_e( 'View', 'crowned-by-zohbug-wp' ); ?></a>
 		</div>
 	</li>
 	<?php

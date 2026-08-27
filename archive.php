@@ -13,7 +13,7 @@ get_header();
 	<section class="page-band">
 		<div class="container">
 			<?php cbz_breadcrumb(); ?>
-			<p class="eyebrow"><?php esc_html_e( 'The Journal', 'crowned-by-zohbug' ); ?></p>
+			<p class="eyebrow"><?php esc_html_e( 'The Journal', 'crowned-by-zohbug-wp' ); ?></p>
 			<h1><?php the_archive_title(); ?></h1>
 			<?php the_archive_description( '<p>', '</p>' ); ?>
 		</div>
@@ -43,8 +43,8 @@ get_header();
 			<?php else : ?>
 				<div class="empty-state">
 					<div class="empty-state__icon"><?php echo cbz_icon( 'crown', 40 ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></div>
-					<h3><?php esc_html_e( 'Nothing found', 'crowned-by-zohbug' ); ?></h3>
-					<p><?php esc_html_e( 'Try a different archive or browse the shop.', 'crowned-by-zohbug' ); ?></p>
+					<h3><?php esc_html_e( 'Nothing found', 'crowned-by-zohbug-wp' ); ?></h3>
+					<p><?php esc_html_e( 'Try a different archive or browse the shop.', 'crowned-by-zohbug-wp' ); ?></p>
 				</div>
 			<?php endif; ?>
 		</div>

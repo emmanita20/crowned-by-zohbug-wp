@@ -62,22 +62,22 @@ function cbz_render_announcement() {
 	if ( is_admin() ) {
 		return;
 	}
-	$lead      = get_option( 'cbz_announcement_lead', __( 'Free shipping on selected orders', 'crowned-by-zohbug' ) );
-	$label     = get_option( 'cbz_announcement_label', __( 'Shop the Crown Collection', 'crowned-by-zohbug' ) );
+	$lead      = get_option( 'cbz_announcement_lead', __( 'Free shipping on selected orders', 'crowned-by-zohbug-wp' ) );
+	$label     = get_option( 'cbz_announcement_label', __( 'Shop the Crown Collection', 'crowned-by-zohbug-wp' ) );
 	$shop_url  = function_exists( 'wc_get_page_permalink' ) ? wc_get_page_permalink( 'shop' ) : home_url( '/shop/' );
 
 	if ( ! $lead ) {
 		return;
 	}
 	?>
-	<div class="announcement" role="region" aria-label="<?php esc_attr_e( 'Store announcement', 'crowned-by-zohbug' ); ?>" data-announcement>
+	<div class="announcement" role="region" aria-label="<?php esc_attr_e( 'Store announcement', 'crowned-by-zohbug-wp' ); ?>" data-announcement>
 		<p>
 			<?php echo esc_html( strtoupper( $lead ) ); ?>
 			<?php if ( $label ) : ?>
 				<a href="<?php echo esc_url( $shop_url ); ?>"><?php echo esc_html( strtoupper( $label ) ); ?></a>
 			<?php endif; ?>
 		</p>
-		<button class="announcement__close" type="button" data-announcement-close aria-label="<?php esc_attr_e( 'Dismiss announcement', 'crowned-by-zohbug' ); ?>">
+		<button class="announcement__close" type="button" data-announcement-close aria-label="<?php esc_attr_e( 'Dismiss announcement', 'crowned-by-zohbug-wp' ); ?>">
 			<?php echo cbz_icon( 'close', 18 ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>
 		</button>
 	</div>
@@ -97,16 +97,37 @@ function cbz_render_product_card( $product_id ) {
 	}
 	$link    = get_permalink( $product_id );
 	$title   = get_the_title( $product_id );
-	$image   = $product->get_image( 'cbz-card', array( 'loading' => 'lazy' ) );
-	$price   = $product->get_price_html();
 	$on_sale = $product->is_on_sale();
 	$rating  = $product->get_average_rating();
+
+	// Use the product photo when set, otherwise a branded fallback so cards
+	// never show a broken/placeholder grey square.
+	if ( has_post_thumbnail( $product_id ) ) {
+		$image = $product->get_image( 'cbz-card', array( 'loading' => 'lazy' ) );
+	} else {
+		$fallback = get_post_meta( $product_id, 'cbz_demo_image', true );
+		if ( ! $fallback ) {
+			$fallback = cbz_asset( 'assets/images/products/product-sovereign.jpg' );
+		}
+		$image = sprintf(
+			'<img src="%1$s" alt="%2$s" loading="lazy">',
+			esc_url( $fallback ),
+			esc_attr( $title )
+		);
+	}
 	?>
 	<li <?php wc_product_class( 'product-card', $product ); ?>>
 		<a class="product-card__media" href="<?php echo esc_url( $link ); ?>">
 			<?php echo $image; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>
 			<?php if ( $on_sale ) : ?>
-				<span class="product-card__badge badge"><?php esc_html_e( 'Sale', 'crowned-by-zohbug' ); ?></span>
+				<span class="product-card__badge badge"><?php esc_html_e( 'Sale', 'crowned-by-zohbug-wp' ); ?></span>
+			<?php endif; ?>
+			<?php if ( $product->is_in_stock() && $product->is_purchasable() ) : ?>
+				<span class="product-card__quick">
+					<?php
+					echo '<span class="btn btn--gold btn--sm">' . esc_html__( 'View', 'crowned-by-zohbug-wp' ) . '</span>';
+					?>
+				</span>
 			<?php endif; ?>
 		</a>
 		<div class="product-card__body">
@@ -115,7 +136,7 @@ function cbz_render_product_card( $product_id ) {
 			<?php endif; ?>
 			<h3 class="product-card__title"><a href="<?php echo esc_url( $link ); ?>"><?php echo esc_html( $title ); ?></a></h3>
 			<div class="product-card__price"><?php echo $price; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></div>
-			<a class="btn btn--gold btn--sm product-card__cta" href="<?php echo esc_url( $link ); ?>"><?php esc_html_e( 'View', 'crowned-by-zohbug' ); ?></a>
+			<a class="btn btn--gold btn--sm product-card__cta" href="<?php echo esc_url( $link ); ?>"><?php esc_html_e( 'View', 'crowned-by-zohbug-wp' ); ?></a>
 		</div>
 	</li>
 	<?php
@@ -128,7 +149,7 @@ function cbz_breadcrumb() {
 	if ( is_front_page() ) {
 		return;
 	}
-	echo '<nav class="breadcrumb" aria-label="' . esc_attr__( 'Breadcrumb', 'crowned-by-zohbug' ) . '"><ol role="list"><li><a href="' . esc_url( home_url( '/' ) ) . '">' . esc_html__( 'Home', 'crowned-by-zohbug' ) . '</a></li>';
+	echo '<nav class="breadcrumb" aria-label="' . esc_attr__( 'Breadcrumb', 'crowned-by-zohbug-wp' ) . '"><ol role="list"><li><a href="' . esc_url( home_url( '/' ) ) . '">' . esc_html__( 'Home', 'crowned-by-zohbug-wp' ) . '</a></li>';
 	if ( function_exists( 'is_woocommerce' ) && ( is_woocommerce() || is_cart() || is_checkout() || is_account_page() ) ) {
 		echo '<li>' . esc_html( woocommerce_page_title( false ) ) . '</li>';
 	} elseif ( is_page() ) {
@@ -138,7 +159,7 @@ function cbz_breadcrumb() {
 	} elseif ( is_archive() ) {
 		echo '<li>' . esc_html( get_the_archive_title() ) . '</li>';
 	} else {
-		echo '<li>' . esc_html__( 'Blog', 'crowned-by-zohbug' ) . '</li>';
+		echo '<li>' . esc_html__( 'Blog', 'crowned-by-zohbug-wp' ) . '</li>';
 	}
 	echo '</ol></nav>';
 }

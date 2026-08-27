@@ -1,0 +1,51 @@
+/*
+Theme Name: Crowned by Zohbug
+Description: Right-to-left language support (Arabic, Hebrew, etc.). Loaded automatically by WordPress on RTL locales.
+*/
+
+/* Direction globals --------------------------------------------------------- */
+body { direction: rtl; unicode-bidi: embed; }
+
+/* Flip directionally-aware layout components */
+.shop-layout,
+.account-layout,
+.contact-layout,
+.split,
+.pdp,
+.checkout-layout,
+.cart-line,
+.admin-shell {
+	direction: rtl;
+}
+
+/* Flip sticky sidebars / drawers / paddings that assume LTR */
+.shop-sidebar,
+.account-nav,
+.admin-sidebar {
+	right: 0;
+	left: auto;
+}
+
+.drawer--right { right: auto; left: 0; }
+.drawer--left { left: auto; right: 0; }
+.mobile-nav { left: auto; right: 0; border-right: 0; border-left: 1px solid var(--line-gold); transform: translateX(102%); }
+.mobile-nav.is-open { transform: none; }
+
+/* Text alignment */
+.section-head--left,
+.text-left { text-align: right; }
+.toolbar,
+.account-title,
+.cart-line__right { text-align: right; }
+
+/* Pagination direction */
+.pagination { direction: ltr; } /* numeric pagination reads naturally LTR */
+
+/* Breadcrumb separator */
+.breadcrumbs li + li::before { content: "\\"; }
+
+/* Hero text block */
+.hero__inner { text-align: right; }
+
+/* Carousel controls */
+.carousel__track { direction: ltr; }

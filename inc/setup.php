@@ -13,6 +13,9 @@ if ( ! defined( 'ABSPATH' ) ) {
  * Register theme supports and menus.
  */
 function cbz_theme_setup() {
+	// Translations.
+	load_theme_textdomain( 'crowned-by-zohbug-wp', CBZ_THEME_DIR . '/languages' );
+
 	// Basic WordPress support.
 	add_theme_support( 'title-tag' );
 	add_theme_support( 'post-thumbnails' );
@@ -44,8 +47,8 @@ function cbz_theme_setup() {
 
 	// Menus.
 	register_nav_menus( array(
-		'primary' => __( 'Primary Menu', 'crowned-by-zohbug' ),
-		'footer'  => __( 'Footer Menu', 'crowned-by-zohbug' ),
+		'primary' => __( 'Primary Menu', 'crowned-by-zohbug-wp' ),
+		'footer'  => __( 'Footer Menu', 'crowned-by-zohbug-wp' ),
 	) );
 
 	// Content width.
@@ -60,9 +63,9 @@ add_action( 'after_setup_theme', 'cbz_theme_setup' );
  */
 function cbz_widgets_init() {
 	register_sidebar( array(
-		'name'          => __( 'Shop Sidebar', 'crowned-by-zohbug' ),
+		'name'          => __( 'Shop Sidebar', 'crowned-by-zohbug-wp' ),
 		'id'            => 'shop-sidebar',
-		'description'   => __( 'Shown on the WooCommerce shop / archive pages.', 'crowned-by-zohbug' ),
+		'description'   => __( 'Shown on the WooCommerce shop / archive pages.', 'crowned-by-zohbug-wp' ),
 		'before_widget' => '<div id="%1$s" class="widget %2$s">',
 		'after_widget'  => '</div>',
 		'before_title'  => '<h3 class="widget__title">',

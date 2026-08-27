@@ -12,14 +12,14 @@ if ( ! defined( 'ABSPATH' ) ) {
 /**
  * Announcement bar widget.
  */
-class CBZ_Widget_Announcement extends \Elementor\Widget_Base {
+class CBZ_Widget_Announcement extends CBZ_Widget_Base {
 
 	public function get_name() {
 		return 'cbz-announcement';
 	}
 
 	public function get_title() {
-		return __( 'Announcement Bar', 'crowned-by-zohbug' );
+		return __( 'Announcement Bar', 'crowned-by-zohbug-wp' );
 	}
 
 	public function get_icon() {
@@ -33,31 +33,31 @@ class CBZ_Widget_Announcement extends \Elementor\Widget_Base {
 	protected function register_controls() {
 		$this->start_controls_section(
 			'content',
-			array( 'label' => __( 'Announcement', 'crowned-by-zohbug' ) )
+			array( 'label' => __( 'Announcement', 'crowned-by-zohbug-wp' ) )
 		);
 
 		$this->add_control(
 			'lead',
 			array(
-				'label'   => __( 'Message', 'crowned-by-zohbug' ),
+				'label'   => __( 'Message', 'crowned-by-zohbug-wp' ),
 				'type'    => \Elementor\Controls_Manager::TEXT,
-				'default' => __( 'Free shipping on selected orders', 'crowned-by-zohbug' ),
+				'default' => __( 'Free shipping on selected orders', 'crowned-by-zohbug-wp' ),
 			)
 		);
 
 		$this->add_control(
 			'link_label',
 			array(
-				'label'   => __( 'Link label', 'crowned-by-zohbug' ),
+				'label'   => __( 'Link label', 'crowned-by-zohbug-wp' ),
 				'type'    => \Elementor\Controls_Manager::TEXT,
-				'default' => __( 'Shop the Crown Collection', 'crowned-by-zohbug' ),
+				'default' => __( 'Shop the Crown Collection', 'crowned-by-zohbug-wp' ),
 			)
 		);
 
 		$this->add_control(
 			'link_url',
 			array(
-				'label'   => __( 'Link URL', 'crowned-by-zohbug' ),
+				'label'   => __( 'Link URL', 'crowned-by-zohbug-wp' ),
 				'type'    => \Elementor\Controls_Manager::URL,
 				'default' => array( 'url' => '#' ),
 			)
@@ -70,7 +70,7 @@ class CBZ_Widget_Announcement extends \Elementor\Widget_Base {
 		$settings = $this->get_settings_for_display();
 		$url      = $settings['link_url']['url'] ?? '#';
 		?>
-		<div class="announcement" role="region" aria-label="<?php esc_attr_e( 'Store announcement', 'crowned-by-zohbug' ); ?>" data-announcement>
+		<div class="announcement" role="region" aria-label="<?php esc_attr_e( 'Store announcement', 'crowned-by-zohbug-wp' ); ?>" data-announcement>
 			<p>
 				<?php echo esc_html( strtoupper( $settings['lead'] ) ); ?>
 				<?php if ( $settings['link_label'] ) : ?>
@@ -78,7 +78,7 @@ class CBZ_Widget_Announcement extends \Elementor\Widget_Base {
 				<?php endif; ?>
 			</p>
 			<button class="announcement__close" type="button" data-announcement-close
-				aria-label="<?php esc_attr_e( 'Dismiss announcement', 'crowned-by-zohbug' ); ?>">&times;</button>
+				aria-label="<?php esc_attr_e( 'Dismiss announcement', 'crowned-by-zohbug-wp' ); ?>">&times;</button>
 		</div>
 		<?php
 	}

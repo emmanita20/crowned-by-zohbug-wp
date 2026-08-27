@@ -21,45 +21,15 @@ if ( ! function_exists( 'WC' ) ) {
 	return;
 }
 
-/**
- * Open the themed shop wrapper.
- */
-function cbz_woocommerce_wrapper_start() {
-	?>
-	<main id="main" class="site-main">
-		<section class="section section--tight">
-			<div class="container">
-				<?php if ( apply_filters( 'cbz_show_breadcrumb', ! is_product() ) ) : ?>
-					<nav class="breadcrumbs" aria-label="<?php esc_attr_e( 'Breadcrumb', 'crowned-by-zohbug' ); ?>">
-						<ol>
-							<li><a href="<?php echo esc_url( home_url( '/' ) ); ?>"><?php esc_html_e( 'Home', 'crowned-by-zohbug' ); ?></a></li>
-							<li aria-current="page"><?php woocommerce_page_title(); ?></li>
-						</ol>
-					</nav>
-				<?php endif; ?>
-	<?php
-}
-add_action( 'woocommerce_before_main_content', 'cbz_woocommerce_wrapper_start', 5 );
-
-/**
- * Close the themed shop wrapper.
- */
-function cbz_woocommerce_wrapper_end() {
-	?>
-			</div><!-- .container -->
-		</section>
-	</main>
-	<?php
-}
-add_action( 'woocommerce_after_main_content', 'cbz_woocommerce_wrapper_end', 50 );
-
 /*
- * Replace WooCommerce's default wrapper output (which prints .woocommerce
- * divs) and default breadcrumbs — the theme renders its own.
+ * Chrome (header/footer/<main>/container/breadcrumb) is provided by the
+ * woocommerce.php template wrapper, so WooCommerce's own wrapper output and
+ * default breadcrumbs are removed to avoid double markup.
  */
 remove_action( 'woocommerce_before_main_content', 'woocommerce_output_content_wrapper', 10 );
 remove_action( 'woocommerce_after_main_content', 'woocommerce_output_content_wrapper_end', 10 );
 remove_action( 'woocommerce_before_main_content', 'woocommerce_breadcrumb', 20 );
+remove_action( 'woocommerce_sidebar', 'woocommerce_get_sidebar', 10 );
 
 /**
  * Grid: columns + products per page.
@@ -110,6 +80,6 @@ add_filter( 'woocommerce_add_to_cart_fragments', 'cbz_cart_count_fragment' );
 add_filter(
 	'woocommerce_product_related_products_heading',
 	function () {
-		return __( 'You May Also Love', 'crowned-by-zohbug' );
+		return __( 'You May Also Love', 'crowned-by-zohbug-wp' );
 	}
 );

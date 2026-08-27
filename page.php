@@ -27,11 +27,11 @@ get_header();
 					the_content();
 					wp_link_pages(
 						array(
-							'before' => '<div class="page-links">' . esc_html__( 'Pages:', 'crowned-by-zohbug' ),
+							'before' => '<div class="page-links">' . esc_html__( 'Pages:', 'crowned-by-zohbug-wp' ),
 							'after'  => '</div>',
 						)
 					);
-					edit_post_link( esc_html__( 'Edit this page', 'crowned-by-zohbug' ), '<p class="text-sm mt-lg">', '</p>' );
+					edit_post_link( esc_html__( 'Edit this page', 'crowned-by-zohbug-wp' ), '<p class="text-sm mt-lg">', '</p>' );
 					?>
 				</article>
 			</div>

@@ -17,7 +17,7 @@ if ( post_password_required() ) {
 			$count = get_comments_number();
 			printf(
 				/* translators: %s: comment count. */
-				esc_html( _n( '%s Review', '%s Reviews', $count, 'crowned-by-zohbug' ) ),
+				esc_html( _n( '%s Review', '%s Reviews', $count, 'crowned-by-zohbug-wp' ) ),
 				esc_html( number_format_i18n( $count ) )
 			);
 			?>
@@ -42,9 +42,9 @@ if ( post_password_required() ) {
 	comment_form(
 		array(
 			'class_form'    => 'comment-form panel',
-			'title_reply'   => esc_html__( 'Leave a Review', 'crowned-by-zohbug' ),
+			'title_reply'   => esc_html__( 'Leave a Review', 'crowned-by-zohbug-wp' ),
 			'class_submit'  => 'btn btn--gold',
-			'comment_field' => '<div class="field"><label class="field__label" for="comment">' . esc_html__( 'Your review', 'crowned-by-zohbug' ) . '</label><textarea class="form-textarea" id="comment" name="comment" rows="5" required></textarea></div>',
+			'comment_field' => '<div class="field"><label class="field__label" for="comment">' . esc_html__( 'Your review', 'crowned-by-zohbug-wp' ) . '</label><textarea class="form-textarea" id="comment" name="comment" rows="5" required></textarea></div>',
 		)
 	);
 	?>

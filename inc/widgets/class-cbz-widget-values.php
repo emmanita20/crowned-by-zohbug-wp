@@ -12,14 +12,14 @@ if ( ! defined( 'ABSPATH' ) ) {
 /**
  * Values / pillars widget.
  */
-class CBZ_Widget_Values extends \Elementor\Widget_Base {
+class CBZ_Widget_Values extends CBZ_Widget_Base {
 
 	public function get_name() {
 		return 'cbz-values';
 	}
 
 	public function get_title() {
-		return __( 'CBZ Brand Values', 'crowned-by-zohbug' );
+		return __( 'CBZ Brand Values', 'crowned-by-zohbug-wp' );
 	}
 
 	public function get_icon() {
@@ -33,15 +33,15 @@ class CBZ_Widget_Values extends \Elementor\Widget_Base {
 	protected function register_controls() {
 		$this->start_controls_section(
 			'content',
-			array( 'label' => __( 'Brand Values', 'crowned-by-zohbug' ) )
+			array( 'label' => __( 'Brand Values', 'crowned-by-zohbug-wp' ) )
 		);
 
 		$this->add_control(
 			'eyebrow',
 			array(
-				'label'   => __( 'Eyebrow label', 'crowned-by-zohbug' ),
+				'label'   => __( 'Eyebrow label', 'crowned-by-zohbug-wp' ),
 				'type'    => \Elementor\Controls_Manager::TEXT,
-				'default' => __( 'Why Crowned by Zohbug', 'crowned-by-zohbug' ),
+				'default' => __( 'Why Crowned by Zohbug', 'crowned-by-zohbug-wp' ),
 			)
 		);
 
@@ -49,15 +49,15 @@ class CBZ_Widget_Values extends \Elementor\Widget_Base {
 		$repeater->add_control(
 			'icon',
 			array(
-				'label'   => __( 'Icon name', 'crowned-by-zohbug' ),
+				'label'   => __( 'Icon name', 'crowned-by-zohbug-wp' ),
 				'type'    => \Elementor\Controls_Manager::SELECT,
 				'options' => array(
-					'shield'   => __( 'Shield (authentic)', 'crowned-by-zohbug' ),
-					'gem'      => __( 'Gem (HD lace)', 'crowned-by-zohbug' ),
-					'truck'    => __( 'Truck (delivery)', 'crowned-by-zohbug' ),
-					'scissors' => __( 'Scissors (bespoke)', 'crowned-by-zohbug' ),
-					'crown'    => __( 'Crown', 'crowned-by-zohbug' ),
-					'heart'    => __( 'Heart', 'crowned-by-zohbug' ),
+					'shield'   => __( 'Shield (authentic)', 'crowned-by-zohbug-wp' ),
+					'gem'      => __( 'Gem (HD lace)', 'crowned-by-zohbug-wp' ),
+					'truck'    => __( 'Truck (delivery)', 'crowned-by-zohbug-wp' ),
+					'scissors' => __( 'Scissors (bespoke)', 'crowned-by-zohbug-wp' ),
+					'crown'    => __( 'Crown', 'crowned-by-zohbug-wp' ),
+					'heart'    => __( 'Heart', 'crowned-by-zohbug-wp' ),
 				),
 				'default' => 'shield',
 			)
@@ -65,15 +65,15 @@ class CBZ_Widget_Values extends \Elementor\Widget_Base {
 		$repeater->add_control(
 			'title',
 			array(
-				'label'   => __( 'Title', 'crowned-by-zohbug' ),
+				'label'   => __( 'Title', 'crowned-by-zohbug-wp' ),
 				'type'    => \Elementor\Controls_Manager::TEXT,
-				'default' => __( 'Authentic Virgin Hair', 'crowned-by-zohbug' ),
+				'default' => __( 'Authentic Virgin Hair', 'crowned-by-zohbug-wp' ),
 			)
 		);
 		$repeater->add_control(
 			'text',
 			array(
-				'label' => __( 'Text', 'crowned-by-zohbug' ),
+				'label' => __( 'Text', 'crowned-by-zohbug-wp' ),
 				'type'  => \Elementor\Controls_Manager::TEXTAREA,
 			)
 		);
@@ -81,24 +81,24 @@ class CBZ_Widget_Values extends \Elementor\Widget_Base {
 		$this->add_control(
 			'items',
 			array(
-				'label'       => __( 'Values', 'crowned-by-zohbug' ),
+				'label'       => __( 'Values', 'crowned-by-zohbug-wp' ),
 				'type'        => \Elementor\Controls_Manager::REPEATER,
 				'fields'      => $repeater->get_controls(),
 				'default'     => array(
 					array(
 						'icon'  => 'shield',
-						'title' => __( 'Authentic Virgin Hair', 'crowned-by-zohbug' ),
-						'text'  => __( 'Double-drawn, cuticle-aligned human hair with zero synthetic blends — full from root to tip.', 'crowned-by-zohbug' ),
+						'title' => __( 'Authentic Virgin Hair', 'crowned-by-zohbug-wp' ),
+						'text'  => __( 'Double-drawn, cuticle-aligned human hair with zero synthetic blends — full from root to tip.', 'crowned-by-zohbug-wp' ),
 					),
 					array(
 						'icon'  => 'gem',
-						'title' => __( 'Invisible HD Lace', 'crowned-by-zohbug' ),
-						'text'  => __( 'Pre-plucked hairlines with bleached knots that melt into every skin tone.', 'crowned-by-zohbug' ),
+						'title' => __( 'Invisible HD Lace', 'crowned-by-zohbug-wp' ),
+						'text'  => __( 'Pre-plucked hairlines with bleached knots that melt into every skin tone.', 'crowned-by-zohbug-wp' ),
 					),
 					array(
 						'icon'  => 'truck',
-						'title' => __( 'Fast, Insured Delivery', 'crowned-by-zohbug' ),
-						'text'  => __( 'Same-day dispatch in Lagos, 2–5 days nationwide and DHL worldwide.', 'crowned-by-zohbug' ),
+						'title' => __( 'Fast, Insured Delivery', 'crowned-by-zohbug-wp' ),
+						'text'  => __( 'Same-day dispatch in Lagos, 2–5 days nationwide and DHL worldwide.', 'crowned-by-zohbug-wp' ),
 					),
 				),
 				'title_field' => '{{{ title }}}',
