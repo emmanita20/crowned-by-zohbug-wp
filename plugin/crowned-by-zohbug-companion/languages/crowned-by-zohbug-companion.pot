@@ -1,0 +1,561 @@
+# Crowned by Zohbug Companion plugin translations
+# Copyright (C) 2026 Crowned by Zohbug
+msgid ""
+msgstr ""
+"Project-Id-Version: Crowned by Zohbug Companion 1.0.0\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: crowned-by-zohbug-companion\n"
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-cpt.php:37
+msgid "Custom Orders"
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-cpt.php:38
+msgid "Custom Order"
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-cpt.php:39
+msgid "New Custom Order"
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-cpt.php:40
+msgid "Edit Custom Order"
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-cpt.php:57
+msgid "Crowned Inbox"
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-cpt.php:58
+msgid "Message"
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-cpt.php:81
+msgid "Customer"
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-cpt.php:82
+msgid "Wig"
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-cpt.php:83
+msgid "Status"
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-cpt.php:98
+msgid "%1$s · %2$s · %3$s"
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-forms.php:40
+msgid "Unknown form action."
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-forms.php:52
+msgid "Security check failed. Please go back and try again."
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-forms.php:87
+msgid "%1$s — %2$s %3$s"
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-forms.php:93
+msgid "No notes supplied."
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-forms.php:99
+msgid "[Crowned by Zohbug] New custom order from %s"
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-forms.php:127
+msgid "%1$s — %2$s"
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-forms.php:129
+msgid "Contact"
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-forms.php:143
+msgid "[Crowned by Zohbug] Contact from %s"
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-forms.php:163
+msgid "Newsletter: %s"
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-kit-importer.php:41
+msgid "Template Kit"
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-kit-importer.php:66
+msgid "Hand-finished in Lagos · Worn worldwide"
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-kit-importer.php:67
+msgid "Every Queen<br>Deserves a <em>Crown</em>"
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-kit-importer.php:68
+msgid "Premium virgin human hair wigs — HD lace frontals, closures and glueless units crafted to melt invisibly and last for years."
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-kit-importer.php:69
+msgid "Shop the Collection"
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-kit-importer.php:72
+msgid "Design a Custom Crown"
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-kit-importer.php:76
+msgid "100% virgin hair"
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-kit-importer.php:77
+msgid "HD invisible lace"
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-kit-importer.php:78
+msgid "24-hour dispatch"
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-kit-importer.php:85
+msgid "The Crown Standard"
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-kit-importer.php:89
+msgid "Authentic Virgin Hair"
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-kit-importer.php:90
+msgid "Double-drawn, cuticle-aligned human hair with zero synthetic blends — full from root to tip."
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-kit-importer.php:94
+msgid "Invisible HD Lace"
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-kit-importer.php:95
+msgid "Pre-plucked hairlines with bleached knots that melt into every skin tone — undetectable, always."
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-kit-importer.php:99
+msgid "Fast, Insured Delivery"
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-kit-importer.php:100
+msgid "Same/next-day dispatch in Lagos, 2–5 days nationwide and DHL worldwide, fully trackable."
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-kit-importer.php:108
+msgid "The Royal Collection"
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-kit-importer.php:109
+msgid "Crowned Favourites"
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-kit-importer.php:110
+msgid "Our most-loved units — each one hand-finished, quality-checked and ready to reign."
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-kit-importer.php:129
+msgid "Our Story"
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-kit-importer.php:130
+msgid "Born in Lagos.<br>Made for <em>Queens</em> everywhere."
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-kit-importer.php:131
+msgid "Crowned by Zohbug began with one belief: every woman deserves to feel regal without compromise. Every unit is hand-knotted by skilled artisans and quality-checked strand by strand."
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-kit-importer.php:133
+msgid "Meet the Atelier"
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-kit-importer.php:136
+msgid "Explore the Lookbook"
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-kit-importer.php:147
+msgid "Bespoke Atelier"
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-kit-importer.php:148
+msgid "Craft a Crown That's <em>Uniquely Yours</em>"
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-kit-importer.php:149
+msgid "Choose texture, length, density, lace and colour — add plucked hairlines, bleached knots or a custom shade. We quote within 24 hours and deliver in 7–14 days."
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-kit-importer.php:151
+msgid "HD frontal, closure or glueless construction"
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-kit-importer.php:152
+msgid "Lengths 14″ to 30″, densities up to 250%"
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-kit-importer.php:153
+msgid "Bridal, birthday and stage specialists"
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-kit-importer.php:155
+msgid "Start Your Custom Order"
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-kit-importer.php:163
+msgid "The Lookbook"
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-kit-importer.php:164
+msgid "Crowns in the Wild"
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-kit-importer.php:165
+msgid "Every look is shoppable — tap a tile to meet the crown behind it."
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-kit-importer.php:172
+msgid "Queen Testimonials"
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-kit-importer.php:173
+msgid "Crowned &amp; Adored"
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-kit-importer.php:175
+msgid "Read all reviews"
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-kit-importer.php:185
+msgid "Care & Revamps"
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-kit-importer.php:186
+msgid "Your Crown,<br>Cared For <em>For Life</em>"
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-kit-importer.php:187
+msgid "Wash every 7–10 wears with sulphate-free shampoo, sleep in satin and book a professional revamp when she needs spa time."
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-kit-importer.php:188
+msgid "Wig Care Guide"
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-kit-importer.php:191
+msgid "FAQs"
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-kit-importer.php:200
+msgid "Ready to reign?"
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-kit-importer.php:201
+msgid "Your Crown is Waiting"
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-kit-importer.php:202
+msgid "Free Lagos delivery on orders over ₦300,000 · Worldwide DHL shipping available."
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-kit-importer.php:203
+msgid "Shop Now"
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-kit-importer.php:206
+msgid "Talk to a Stylist"
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-kit-importer.php:214
+msgid "Join the Crown Club"
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-kit-importer.php:215
+msgid "Be first to see new drops and private sales — enjoy 10% off with code CROWN10."
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-kit-importer.php:216
+msgid "Subscribe"
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-kit-importer.php:217
+msgid "Your email address"
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-kit-importer.php:233
+msgid "Home"
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-kit-importer.php:237
+msgid "About"
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-kit-importer.php:245
+msgid "More Than a Wig —<br>a <em>Crowning</em> Moment"
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-kit-importer.php:246
+msgid "Every unit is hand-knotted by skilled artisans in our Lagos atelier using 100% unprocessed virgin human hair, quality-checked strand by strand."
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-kit-importer.php:252
+msgid "What We Stand For"
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-kit-importer.php:265
+msgid "Design Your <em>Custom Crown</em>"
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-kit-importer.php:266
+msgid "Every bespoke piece is made to your brief and quoted within 24 hours."
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-kit-importer.php:279
+msgid "Lookbook"
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-kit-importer.php:292
+msgid "Reviews"
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-kit-importer.php:310
+msgid "Help Centre"
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-kit-importer.php:311
+msgid "Frequently Asked <em>Questions</em>"
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-kit-importer.php:313
+msgid "How long does delivery take?"
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-kit-importer.php:313
+msgid "Lagos: same/next business day. Nationwide: 2–5 days. International DHL: 5–10 days, fully tracked."
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-kit-importer.php:314
+msgid "What is your return policy?"
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-kit-importer.php:314
+msgid "Unworn units may be returned within 3 days with lace uncut. Custom orders are final sale."
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-kit-importer.php:315
+msgid "Are glueless wigs secure?"
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-kit-importer.php:315
+msgid "Yes — adjustable straps, elastic band and combs give a snug, adhesive-free fit."
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-kit-importer.php:424
+msgid "Not permitted."
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-kit-importer.php:533
+msgid "Crowned by Zohbug — Template Kit"
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-kit-importer.php:536
+msgid "Template kit imported! Your Home page is now live and every section is fully editable in Elementor."
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-kit-importer.php:536
+msgid "View site"
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-kit-importer.php:538
+msgid "JSON kit written to plugin/template-kit/cbz-kit.json."
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-kit-importer.php:540
+msgid "Elementor must be installed and active to import the kit."
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-kit-importer.php:544
+msgid "Import a complete, pixel-ready storefront built entirely from the Crowned widget library — hero, values, product grid, brand story, custom orders, lookbook, reviews, care, final CTA and newsletter. Every block is a normal Elementor widget you can drag, edit and restyle."
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-kit-importer.php:548
+msgid "One-click import"
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-kit-importer.php:549
+msgid "Creates (or updates) the Home, About, Custom Orders, Contact, Lookbook, Reviews and FAQs pages and sets Home as your front page. Existing content is not deleted."
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-kit-importer.php:554
+msgid "Import Crowned Template Kit"
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-kit-importer.php:559
+msgid "Export kit as JSON (Elementor Pro)"
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-kit-importer.php:562
+msgid "Install and activate Elementor to enable the importer."
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-kit-importer.php:566
+msgid "Widgets included"
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-kit-importer.php:606
+msgid "The lace melted instantly and the hair is genuinely full from root to tip. Ordered Monday, wore her to a wedding that weekend."
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-kit-importer.php:610
+msgid "My Sovereign body wave is the best wig I have ever owned — three months in and zero shedding. Worth every naira."
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-kit-importer.php:614
+msgid "International DHL delivery was fast and tracked, and the custom colour matched my reference photos perfectly."
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-settings.php:66
+msgid "Crowned by Zohbug"
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-settings.php:67
+msgid "Crowned"
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-settings.php:76
+msgid "Settings"
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-settings.php:120
+msgid "Crowned by Zohbug — Store Settings"
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-settings.php:125
+msgid "WhatsApp link"
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-settings.php:126
+msgid "Full wa.me link used by the concierge and contact buttons."
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-settings.php:129
+msgid "Phone"
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-settings.php:133
+msgid "Support email"
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-settings.php:137
+msgid "Instagram"
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-settings.php:141
+msgid "TikTok"
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-settings.php:145
+msgid "Facebook"
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-settings.php:149
+msgid "Announcement bar text"
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-settings.php:153
+msgid "Free-shipping threshold (₦)"
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-settings.php:157
+msgid "Staff team discount (%)"
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-settings.php:161
+msgid "Save settings"
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-shortcodes.php:37
+msgid "Chat on WhatsApp"
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-shortcodes.php:43
+msgid "Hello Crowned by Zohbug 👑"
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-shortcodes.php:64
+msgid "Store announcement"
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-shortcodes.php:84
+msgid "Full name"
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-shortcodes.php:88
+msgid "Email"
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-shortcodes.php:96
+msgid "Send Message"
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-shortcodes.php:114
+msgid "Design your crown"
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-shortcodes.php:115
+msgid "Tell us your specs — we quote within 24 hours."
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-shortcodes.php:118
+msgid "First name"
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-shortcodes.php:119
+msgid "Last name"
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-shortcodes.php:123
+msgid "Phone / WhatsApp"
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-shortcodes.php:127
+msgid "Wig type"
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-shortcodes.php:133
+msgid "Texture"
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-shortcodes.php:139
+msgid "Length"
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-shortcodes.php:149
+msgid "Density"
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-shortcodes.php:155
+msgid "Lace"
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-shortcodes.php:161
+msgid "Colour"
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-shortcodes.php:168
+msgid "Notes / customisations"
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-shortcodes.php:169
+msgid "Plucked hairline, bleached knots, custom colour, occasion…"
+msgstr ""
+
+#: plugin/crowned-by-zohbug-companion/inc/class-cbz-shortcodes.php:171
+msgid "Request a Quote"
+msgstr ""

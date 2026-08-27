@@ -83,3 +83,99 @@ add_filter(
 		return __( 'You May Also Love', 'crowned-by-zohbug-wp' );
 	}
 );
+
+/*
+ * Branded quantity stepper: wrap the number input with +/- controls on both
+ * the single-product form and the cart. The inputs stay native (WC reads
+ * them normally) so there is no template/version drift.
+ */
+add_action(
+	'woocommerce_before_quantity_input_field',
+	function () {
+		echo '<span class="qty-stepper"><button type="button" class="qty-stepper__btn qty-stepper__minus" aria-label="' . esc_attr__( 'Decrease quantity', 'crowned-by-zohbug-wp' ) . '">−</button>';
+	}
+);
+add_action(
+	'woocommerce_after_quantity_input_field',
+	function () {
+		echo '<button type="button" class="qty-stepper__btn qty-stepper__plus" aria-label="' . esc_attr__( 'Increase quantity', 'crowned-by-zohbug-wp' ) . '">+</button></span>';
+	}
+);
+
+/**
+ * Inline JS to drive the quantity stepper (delegated, works on cart + product).
+ */
+add_action(
+	'wp_footer',
+	function () {
+		if ( is_admin() || ! function_exists( 'is_woocommerce' ) ) {
+			return;
+		}
+		if ( ! ( is_woocommerce() || is_cart() || is_checkout() ) ) {
+			return;
+		}
+		?>
+		<script>
+		( function () {
+			document.addEventListener( 'click', function ( e ) {
+				var btn = e.target.closest( '.qty-stepper__btn' );
+				if ( ! btn ) { return; }
+				var wrap = btn.closest( '.qty-stepper' );
+				if ( ! wrap ) { return; }
+				var input = wrap.querySelector( '.qty' );
+				if ( ! input ) { return; }
+				var step = parseFloat( input.step || 1 );
+				var min  = input.min ? parseFloat( input.min ) : 0;
+				var max  = input.max ? parseFloat( input.max ) : Infinity;
+				var val  = parseFloat( input.value || 0 );
+				var next = btn.classList.contains( 'qty-stepper__plus' ) ? val + step : val - step;
+				if ( next < min ) { next = min; }
+				if ( next > max ) { next = max; }
+				input.value = next;
+				input.dispatchEvent( new Event( 'change', { bubbles: true } ) );
+				var form = input.closest( 'form' );
+				if ( form && form.classList.contains( 'woocommerce-cart-form' ) ) {
+					var update = form.querySelector( '[name="update_cart"]' );
+					if ( update ) { update.removeAttribute( 'disabled' ); }
+				}
+			} );
+		}() );
+		</script>
+		<?php
+	}
+);
+
+/*
+ * Storefront notices (success / info / error) are themed via the template
+ * override woocommerce/notices/notice.php, which wraps the standard
+ * .woocommerce-message / .woocommerce-info / .woocommerce-error lists with the
+ * .cbz-wc-notice design-system component. The markup keeps WooCommerce's
+ * default class names so its dismiss JS keeps working.
+ */
+
+/**
+ * Small inline script so clicking a notice's dismiss control removes it.
+ */
+add_action(
+	'wp_footer',
+	function () {
+		if ( is_admin() || ! function_exists( 'is_woocommerce' ) ) {
+			return;
+		}
+		if ( ! ( is_woocommerce() || is_cart() || is_checkout() || is_account_page() ) ) {
+			return;
+		}
+		?>
+		<script>
+		( function () {
+			document.addEventListener( 'click', function ( e ) {
+				if ( e.target.closest( '.cbz-wc-notice__close' ) ) {
+					var n = e.target.closest( '.cbz-wc-notice' );
+					if ( n ) { n.remove(); }
+				}
+			} );
+		}() );
+		</script>
+		<?php
+	}
+);
