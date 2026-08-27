@@ -1,91 +1,67 @@
 #!/usr/bin/env python3
 """
-Build an Envato/Elementor Template Kit ZIP for Crowned by Zohbug.
+Build a native Elementor "Website Kit" ZIP importable via:
+    Elementor > Tools > Import / Export Kit > Start Import
 
-Output: dist/crowned-by-zohbug-template-kit.zip
+Output: dist/crowned-by-zohbug-elementor-kit.zip
 
-Import via: Elementor > Tools > Import / Export Kit (or Envato Elements).
-The kit's sections are composed from the theme's "Crowned by Zohbug" widget
-library (cbz-*), which the theme registers — so the theme + companion plugin
-must be active. WooCommerce product grids populate from the live catalog.
+This matches the exact on-disk format Elementor itself produces when exporting
+a site (verified against Elementor's import-export source):
+
+    manifest.json                     root manifest (this exact filename)
+    site-settings.json                global colors / fonts / theme style
+    content/page/<id>/post.json       one document per page (content+settings+metadata)
+
+Sections are composed from the theme's "cbz-*" widget library, so the theme
++ companion plugin must be active. WooCommerce product grids pull live data.
+A separate Envato-format kit is no longer the primary output.
 """
-import json, os, shutil, zipfile, hashlib, re
+import json, os, shutil, zipfile, hashlib
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-BUILD = "/tmp/cbz-kit"
-OUT = os.path.join(ROOT, "dist", "crowned-by-zohbug-template-kit.zip")
-DOMAIN = "crowned-by-zohbug-wp"
+BUILD = "/tmp/cbz-kit-native"
+OUT = os.path.join(ROOT, "dist", "crowned-by-zohbug-elementor-kit.zip")
+FORMAT_VERSION = "1.0"
+ELEMENTOR_VERSION = "3.21.0"
 
-# brand palette -------------------------------------------------------------
-GLOBAL_COLORS = {
-    "system_colors": [
-        {"_id": "primary",   "title": "Primary Pink",   "color": "#C9407C"},
-        {"_id": "secondary", "title": "Gold",           "color": "#D6A84F"},
-        {"_id": "text",      "title": "Text Cream",     "color": "#F4EAD8"},
-        {"_id": "accent",    "title": "Background",     "color": "#14100C"},
-    ],
-    "custom_colors": [
-        {"_id": "gold",      "title": "Gold",           "color": "#D6A84F"},
-        {"_id": "goldlight", "title": "Light Gold",     "color": "#EBC77E"},
-        {"_id": "pink",      "title": "Blush Pink",     "color": "#F49BC1"},
-        {"_id": "burgundy",  "title": "Burgundy",       "color": "#3A1420"},
-        {"_id": "cream",     "title": "Cream",          "color": "#F4EAD8"},
-        {"_id": "ink",       "title": "Ink",            "color": "#17110B"},
-        {"_id": "success",   "title": "Success",        "color": "#7DD1A5"},
-        {"_id": "danger",    "title": "Danger",         "color": "#E57373"},
-    ],
-}
+# Absolute image base (raw GitHub on the pushed branch). Elementor downloads
+# these into the media library on import, so no bundled-file rewrite is needed.
+IMG_BASE = ("https://raw.githubusercontent.com/emmanita20/crowned-by-zohbug-wp/"
+            "arena/01a042e1-crowned-by-zohbug-wp/assets/images/")
 
-GLOBAL_FONTS = [
-    {"_id": "primary",   "title": "Primary / Body",
-     "typography_typography": "custom", "typography_font_family": "Montserrat",
-     "typography_font_weight": "400"},
-    {"_id": "secondary", "title": "Headings",
-     "typography_typography": "custom", "typography_font_family": "Playfair Display",
-     "typography_font_weight": "600"},
-    {"_id": "text",      "title": "Text",
-     "typography_typography": "custom", "typography_font_family": "Montserrat",
-     "typography_font_weight": "400"},
-    {"_id": "accent",    "title": "Accent Script",
-     "typography_typography": "custom", "typography_font_family": "Great Vibes",
-     "typography_font_weight": "400"},
-]
-
-# --------------------------------------------------------------------------
-def hexid():
+# ---------------------------------------------------------------------------
+def hid():
     return hashlib.md5(os.urandom(16)).hexdigest()[:7]
 
-def img(rel):
-    """Bundled kit image value; Elementor rewrites {{BASE_URL}} on import."""
-    return {"url": "{{BASE_URL}}images/" + os.path.basename(rel),
-            "id": "", "alt": "", "source": "kit"}
+def img(subpath):
+    # subpath is relative to assets/images/, e.g. "editorial/hero.jpg"
+    return {"url": IMG_BASE + subpath.replace("\\", "/"), "id": "", "alt": "",
+            "source": "remote", "size": ""}
 
 def link(url):
     return {"url": url, "is_external": "", "nofollow": ""}
 
 def widget(wtype, settings):
-    return {"id": hexid(), "elType": "widget", "widgetType": wtype,
+    return {"id": hid(), "elType": "widget", "widgetType": wtype,
             "settings": settings, "elements": []}
 
 def shortcode(sc):
     return widget("shortcode", {"shortcode": sc})
 
-def section(widgets, full=True, tone=""):
-    s = {"id": hexid(), "elType": "section",
-         "settings": {"layout": "full_width" if full else "boxed",
-                      "gap": "no", "structure": "10",
-                      "padding": {"unit": "px", "top": "0", "right": "0",
-                                  "bottom": "0", "left": "0", "isLinked": False}},
-         "elements": [
-             {"id": hexid(), "elType": "column",
-              "settings": {"_column_size": 100, "_inline_size": None},
-              "elements": widgets}]}
-    return s
+def section(widgets):
+    return {
+        "id": hid(), "elType": "section",
+        "settings": {"layout": "full_width", "gap": "no", "structure": "10",
+                     "padding": {"unit": "px", "top": "0", "right": "0",
+                                 "bottom": "0", "left": "0", "isLinked": False}},
+        "elements": [
+            {"id": hid(), "elType": "column",
+             "settings": {"_column_size": 100, "_inline_size": None},
+             "elements": widgets}
+        ],
+    }
 
-def document(sections):
-    return sections
-
-# ---- shared repeater content ---------------------------------------------
+# ---- shared repeater content ----------------------------------------------
 def values_items():
     return [
         {"icon": "shield", "title": "Authentic Virgin Hair",
@@ -93,7 +69,7 @@ def values_items():
         {"icon": "gem", "title": "Invisible HD Lace",
          "text": "Pre-plucked hairlines with bleached knots that melt into every skin tone — undetectable, always."},
         {"icon": "truck", "title": "Fast, Insured Delivery",
-         "text": "Same/next-day dispatch in Lagos, 2–5 days nationwide and DHL worldwide, fully trackable."},
+         "text": "Same/next-day dispatch in Lagos, 2-5 days nationwide and DHL worldwide, fully trackable."},
     ]
 
 def lookbook_tiles():
@@ -105,11 +81,8 @@ def lookbook_tiles():
         ("look-bridal.jpg", "Bridal", "The Aisle Crown", ""),
         ("look-glueless.jpg", "Glueless", "Sixty-Second Glam", ""),
     ]
-    out = []
-    for f, tag, cap, tall in data:
-        out.append({"image": img("images/" + f), "tag": tag, "caption": cap,
-                    "tall": tall, "link": link("/shop/")})
-    return out
+    return [{"image": img("lookbook/" + f), "tag": t, "caption": c,
+             "tall": tall, "link": link("/shop/")} for f, t, c, tall in data]
 
 def reviews():
     return [
@@ -124,11 +97,11 @@ def reviews():
          "text": "International DHL delivery was fast and tracked, and the custom colour matched my reference photos perfectly."},
     ]
 
-# ---- pages ----------------------------------------------------------------
-def home():
+# ---- page content (list of Elementor sections) ----------------------------
+def home_content():
     return [
         section([widget("cbz-hero", {
-            "background": img("assets/images/editorial/hero.jpg"),
+            "background": img("editorial/hero.jpg"),
             "eyebrow": "Hand-finished in Lagos · Worn worldwide",
             "title": "Every Queen<br>Deserves a <em>Crown</em>",
             "lede": "Premium virgin human hair wigs — HD lace frontals, closures and glueless units crafted to melt invisibly and last for years.",
@@ -142,18 +115,18 @@ def home():
             "lede": "Our most-loved units — each one hand-finished, quality-checked and ready to reign."})]),
         section([widget("cbz-product-grid", {"source": "featured", "count": 4})]),
         section([widget("cbz-split", {
-            "image": img("assets/images/editorial/brand-story.jpg"), "reverse": "", "tone": "burgundy",
+            "image": img("editorial/brand-story.jpg"), "reverse": "", "tone": "burgundy",
             "eyebrow": "Our Story", "title": "Born in Lagos.<br>Made for <em>Queens</em> everywhere.",
             "body": "<p>Crowned by Zohbug began with one belief: every woman deserves to feel regal without compromise. Every unit is hand-knotted by skilled artisans and quality-checked strand by strand.</p>",
             "bullets": [],
             "primary_label": "Meet the Atelier", "primary_link": link("/about/"), "primary_style": "btn--gold",
             "secondary_label": "Explore the Lookbook", "secondary_link": link("/lookbook/"), "secondary_style": "btn--light"})]),
         section([widget("cbz-split", {
-            "image": img("assets/images/editorial/custom-wig.jpg"), "reverse": "yes", "tone": "cream",
-            "eyebrow": "Bespoke Atelier", "title": "Craft a Crown That\\'s <em>Uniquely Yours</em>",
-            "body": "<p>Choose texture, length, density, lace and colour — add plucked hairlines, bleached knots or a custom shade. We quote within 24 hours and deliver in 7–14 days.</p>",
+            "image": img("editorial/custom-wig.jpg"), "reverse": "yes", "tone": "cream",
+            "eyebrow": "Bespoke Atelier", "title": "Craft a Crown That's <em>Uniquely Yours</em>",
+            "body": "<p>Choose texture, length, density, lace and colour — add plucked hairlines, bleached knots or a custom shade. We quote within 24 hours and deliver in 7-14 days.</p>",
             "bullets": [{"item": "HD frontal, closure or glueless construction"},
-                        {"item": "Lengths 14&Prime; to 30&Prime;, densities up to 250%"},
+                        {"item": "Lengths 14 to 30 inches, densities up to 250%"},
                         {"item": "Bridal, birthday and stage specialists"}],
             "primary_label": "Start Your Custom Order", "primary_link": link("/custom-orders/"), "primary_style": "btn--primary"})]),
         section([widget("cbz-lookbook", {
@@ -165,15 +138,15 @@ def home():
             "reviews": reviews(),
             "primary_label": "Read all reviews", "primary_link": link("/reviews/")})]),
         section([widget("cbz-split", {
-            "image": img("assets/images/editorial/wig-care.jpg"), "reverse": "", "tone": "",
+            "image": img("editorial/wig-care.jpg"), "reverse": "", "tone": "",
             "eyebrow": "Care &amp; Revamps", "title": "Your Crown,<br>Cared For <em>For Life</em>",
-            "body": "<p>Wash every 7–10 wears with sulphate-free shampoo, sleep in satin and book a professional revamp when she needs spa time.</p>",
-            "primary_label": "Wig Care Guide", "primary_link": link("/wig-care/"), "primary_style": "btn--gold",
+            "body": "<p>Wash every 7-10 wears with sulphate-free shampoo, sleep in satin and book a professional revamp when she needs spa time.</p>",
+            "primary_label": "Wig Care Guide", "primary_link": link("/faqs/"), "primary_style": "btn--gold",
             "secondary_label": "FAQs", "secondary_link": link("/faqs/"), "secondary_style": "btn--dark"})]),
         section([widget("cbz-cta", {
-            "background": img("assets/images/editorial/final-cta.jpg"),
+            "background": img("editorial/final-cta.jpg"),
             "eyebrow": "Ready to reign?", "title": "Your Crown is Waiting",
-            "lede": "Free Lagos delivery on orders over ₦300,000 · Worldwide DHL shipping available.",
+            "lede": "Free Lagos delivery on orders over N300,000 · Worldwide DHL shipping available.",
             "primary_label": "Shop Now", "primary_link": link("/shop/"), "primary_style": "btn--gold",
             "secondary_label": "Talk to a Stylist", "secondary_link": link("/contact/"), "secondary_style": "btn--light"})]),
         section([widget("cbz-newsletter", {
@@ -182,10 +155,10 @@ def home():
             "button_label": "Subscribe", "placeholder": "Your email address"})]),
     ]
 
-def about():
+def about_content():
     return [
         section([widget("cbz-split", {
-            "image": img("assets/images/editorial/brand-story.jpg"), "tone": "",
+            "image": img("editorial/brand-story.jpg"), "tone": "",
             "eyebrow": "Our Story", "title": "More Than a Wig —<br>a <em>Crowning</em> Moment",
             "body": "<p>Every unit is hand-knotted by skilled artisans in our Lagos atelier using 100% unprocessed virgin human hair, quality-checked strand by strand.</p>"})]),
         section([widget("cbz-values", {"eyebrow": "What We Stand For", "items": values_items()})]),
@@ -193,7 +166,7 @@ def about():
             "eyebrow": "Queen Testimonials", "title": "Crowned &amp; Adored", "reviews": reviews()})]),
     ]
 
-def custom_orders():
+def custom_content():
     return [
         section([widget("cbz-heading", {
             "eyebrow": "Bespoke Atelier", "title": "Design Your <em>Custom Crown</em>",
@@ -201,189 +174,182 @@ def custom_orders():
         section([shortcode("[cbz_custom_order_form]")]),
     ]
 
-def contact():
+def contact_content():
     return [section([widget("cbz-contact", {})])]
 
-def lookbook():
+def lookbook_content():
     return [section([widget("cbz-lookbook", {
         "eyebrow": "The Lookbook", "title": "Crowns in the Wild",
         "lede": "Every look is shoppable — tap a tile to meet the crown behind it.",
         "tiles": lookbook_tiles()})])]
 
-def reviews_page():
+def reviews_content():
     return [section([widget("cbz-reviews", {
         "eyebrow": "Queen Testimonials", "title": "Crowned &amp; Adored", "reviews": reviews()})])]
 
-def faqs():
+def faqs_content():
     return [section([widget("cbz-faq", {
         "eyebrow": "Help Centre", "title": "Frequently Asked <em>Questions</em>",
         "items": [
             {"question": "How long does delivery take?",
-             "answer": "Lagos: same/next business day. Nationwide: 2–5 days. International DHL: 5–10 days, fully tracked.", "open": "yes"},
+             "answer": "Lagos: same/next business day. Nationwide: 2-5 days. International DHL: 5-10 days, fully tracked.", "open": "yes"},
             {"question": "What is your return policy?",
              "answer": "Unworn units may be returned within 3 days with the lace uncut and intact. Custom orders are final sale."},
             {"question": "Are glueless wigs secure?",
              "answer": "Yes — adjustable straps, an elastic band and combs give a snug, adhesive-free fit."},
             {"question": "How do I care for my crown?",
-             "answer": "Wash every 7–10 wears with sulphate-free shampoo, detangle from the ends and sleep on satin."},
+             "answer": "Wash every 7-10 wears with sulphate-free shampoo, detangle from the ends and sleep on satin."},
         ]})])]
 
+# id -> (title, slug, content, show_on_front)
 PAGES = [
-    ("cbz-home.json",          "Home",           "page",   "home",         home()),
-    ("cbz-about.json",         "About",          "page",   "about",        about()),
-    ("cbz-custom-orders.json", "Custom Orders",  "page",   "custom-orders", custom_orders()),
-    ("cbz-contact.json",       "Contact",        "page",   "contact",      contact()),
-    ("cbz-lookbook.json",      "Lookbook",       "page",   "lookbook",     lookbook()),
-    ("cbz-reviews.json",       "Reviews",        "page",   "reviews",      reviews_page()),
-    ("cbz-faqs.json",          "FAQs",           "page",   "faqs",         faqs()),
+    (1001, "Home",          "home",          home_content,    True),
+    (1002, "About",         "about",         about_content,   False),
+    (1003, "Custom Orders", "custom-orders", custom_content,  False),
+    (1004, "Contact",       "contact",       contact_content, False),
+    (1005, "Lookbook",      "lookbook",      lookbook_content, False),
+    (1006, "Reviews",       "reviews",       reviews_content, False),
+    (1007, "FAQs",          "faqs",          faqs_content,    False),
 ]
 
-# ---- images to bundle -----------------------------------------------------
-IMAGE_FILES = (
-    [f"assets/images/editorial/{n}" for n in
-     ["hero.jpg", "brand-story.jpg", "custom-wig.jpg", "wig-care.jpg", "final-cta.jpg"]]
-    + [f"assets/images/lookbook/{n}" for n in
-       ["look-straight.jpg", "look-bodywave.jpg", "look-curly.jpg",
-        "look-deepwave.jpg", "look-bridal.jpg", "look-glueless.jpg"]]
-)
+SITE_SETTINGS = {
+    "settings": {
+        "custom_colors": [
+            {"_id": "cbzgold", "title": "Gold", "color": "#D6A84F"},
+            {"_id": "cbzgoldlight", "title": "Light Gold", "color": "#EBC77E"},
+            {"_id": "cbzpink", "title": "Blush Pink", "color": "#F49BC1"},
+            {"_id": "cbzprimary", "title": "Primary Pink", "color": "#C9407C"},
+            {"_id": "cbzburgundy", "title": "Burgundy", "color": "#3A1420"},
+            {"_id": "cbzcream", "title": "Cream", "color": "#F4EAD8"},
+            {"_id": "cbzink", "title": "Ink", "color": "#14100C"},
+        ],
+        "system_colors": [
+            {"_id": "primary", "title": "Primary", "color": "#C9407C"},
+            {"_id": "secondary", "title": "Secondary", "color": "#D6A84F"},
+            {"_id": "text", "title": "Text", "color": "#F4EAD8"},
+            {"_id": "accent", "title": "Accent", "color": "#14100C"},
+        ],
+        "custom_typography": [
+            {"_id": "cbzheading", "title": "Headings",
+             "typography_typography": "custom", "typography_font_family": "Playfair Display",
+             "typography_font_weight": "600"},
+            {"_id": "cbzbody", "title": "Body",
+             "typography_typography": "custom", "typography_font_family": "Montserrat",
+             "typography_font_weight": "400"},
+            {"_id": "cbzscript", "title": "Script Accent",
+             "typography_typography": "custom", "typography_font_family": "Great Vibes",
+             "typography_font_weight": "400"},
+        ],
+        "system_typography": [
+            {"_id": "primary", "title": "Primary",
+             "typography_typography": "custom", "typography_font_family": "Montserrat",
+             "typography_font_weight": "400"},
+            {"_id": "secondary", "title": "Secondary",
+             "typography_typography": "custom", "typography_font_family": "Playfair Display",
+             "typography_font_weight": "600"},
+            {"_id": "text", "title": "Text",
+             "typography_typography": "custom", "typography_font_family": "Montserrat",
+             "typography_font_weight": "400"},
+            {"_id": "accent", "title": "Accent",
+             "typography_typography": "custom", "typography_font_family": "Great Vibes",
+             "typography_font_weight": "400"},
+        ],
+        "default_generic_fonts": "Sans-serif",
+        "container_width": {"unit": "px", "size": 1140},
+        "space_between_widgets": {"unit": "px", "size": 0, "column": "0",
+                                  "isLinked": True},
+        "body_background_background": "classic",
+        "body_background_color": "#14100C",
+        "body_color": "#F4EAD8",
+        "heading_color": "#F4EAD8",
+        "link_normal_color": "#D6A84F",
+        "container_padding": {"unit": "px", "top": "0", "right": "0",
+                              "bottom": "0", "left": "0", "isLinked": True},
+    },
+}
 
 def main():
     if os.path.exists(BUILD):
         shutil.rmtree(BUILD)
-    os.makedirs(os.path.join(BUILD, "templates"))
-    os.makedirs(os.path.join(BUILD, "images"))
+    os.makedirs(BUILD)
 
-    # Kit thumbnail (shown in the Envato Elements / Elementor kit library).
-    shot = os.path.join(ROOT, "screenshot.png")
-    if os.path.exists(shot):
-        shutil.copy2(shot, os.path.join(BUILD, "thumbnail.png"))
+    content_manifest = {"page": {}}
 
-    files = {}
-    images = []
-
-    # page templates
-    for fname, title, ptype, slug, content in PAGES:
-        tpl = {
+    for pid, title, slug, content_fn, front in PAGES:
+        sections = content_fn()
+        page_dir = os.path.join(BUILD, "content", "page", str(pid))
+        os.makedirs(page_dir, exist_ok=True)
+        document = {
             "version": "0.4",
             "title": title,
-            "type": ptype,
-            "content": content,
+            "type": "wp-page",
+            "content": sections,
+            "settings": [],
+            "metadata": [],
             "page_settings": [],
-            "display_conditions": [],
         }
-        path = os.path.join(BUILD, "templates", fname)
-        with open(path, "w", encoding="utf-8") as fh:
-            json.dump(tpl, fh, ensure_ascii=False, indent=2)
-        files["templates/" + fname] = {
-            "file": "templates/" + fname,
-            "name": title,
-            "templateType": ptype,
-            "pageSettings": [],
-            "displayConditions": [],
-            "thumbnail": "",
-            "url": "{{BASE_URL}}templates/" + fname,
-        }
-    # global settings
-    global_settings = {
-        "system_colors": GLOBAL_COLORS["system_colors"],
-        "custom_colors": GLOBAL_COLORS["custom_colors"],
-        "system_typography": GLOBAL_FONTS,
-        "custom_typography": [],
-        "default_generic_fonts": "Sans-serif",
-        "container_padding": {"unit": "px", "top": "10", "right": "10",
-                              "bottom": "10", "left": "10", "isLinked": True},
-        "container_width": {"unit": "px", "size": 1140},
-        "space_between_widgets": {"unit": "px", "size": 20},
-        "body_background_background": "classic",
-        "body_background_color": "#14100C",
-        "heading_color": "#F4EAD8",
-        "link_normal_color": "#D6A84F",
-    }
-    with open(os.path.join(BUILD, "global.json"), "w", encoding="utf-8") as fh:
-        json.dump(global_settings, fh, ensure_ascii=False, indent=2)
+        with open(os.path.join(page_dir, "post.json"), "w", encoding="utf-8") as fh:
+            json.dump(document, fh, ensure_ascii=False, indent=2)
 
-    # copy images and build the importer's image-asset manifest
-    imported = set()
-    images = []
-    for rel in IMAGE_FILES:
-        src = os.path.join(ROOT, rel)
-        base = os.path.basename(rel)
-        dst = os.path.join(BUILD, "images", base)
-        if os.path.exists(src):
-            shutil.copy2(src, dst)
-        else:
-            print("  [warn] missing image:", rel)
-        imported.add(base)
-        images.append({
-            "url": "{{BASE_URL}}images/" + base,
-            "filename": base,
-            "key": "images/" + base,
-            "thumbnailUrl": "{{BASE_URL}}images/" + base,
-        })
+        meta = {
+            "title": title,
+            "excerpt": "",
+            "doc_type": "wp-page",
+            "thumbnail": False,
+            "url": "/" + ("" if front else slug + "/"),
+            "terms": [],
+            "slug": slug,
+        }
+        if front:
+            meta["show_on_front"] = True
+        content_manifest["page"][str(pid)] = meta
+
+    with open(os.path.join(BUILD, "site-settings.json"), "w", encoding="utf-8") as fh:
+        json.dump(SITE_SETTINGS, fh, ensure_ascii=False, indent=2)
 
     manifest = {
-        "version": "0.6",
+        "name": "crowned-by-zohbug",
         "title": "Crowned by Zohbug",
-        "description": ("Luxury human-hair wig storefront kit built from the "
-                        "Crowned by Zohbug widget library for Elementor + WooCommerce."),
-        "library": "Crowned by Zohbug",
-        "tags": ["woocommerce", "beauty", "fashion", "luxury", "dark", "gold"],
+        "description": "Luxury human-hair wig storefront kit (Elementor + WooCommerce).",
         "author": "Crowned by Zohbug",
+        "version": FORMAT_VERSION,
+        "elementor_version": ELEMENTOR_VERSION,
+        "created": "2026-08-27 00:00:00",
+        "thumbnail": False,
         "site": "https://www.crownedbyzohbug.com/",
-        "files": files,
-        "activeKit": "Crowned by Zohbug",
-        "templates": [{
-            "name": f["name"], "file": f["file"],
-            "templateType": f["templateType"],
-            "thumbnail": f["thumbnail"],
-        } for f in files.values()],
-        "images": images,
-        # Only WordPress.org-hosted plugins are auto-installed by Elementor.
-        # The Crowned theme (registers the cbz-* widgets) and the Crowned
-        # companion plugin must already be active; that is covered in README.
-        "required_plugins": [
-            {"name": "Elementor", "slug": "elementor",
-             "plugin_file": "elementor/elementor.php",
-             "url": "https://wordpress.org/plugins/elementor/"},
-            {"name": "WooCommerce", "slug": "woocommerce",
-             "plugin_file": "woocommerce/woocommerce.php",
-             "url": "https://wordpress.org/plugins/woocommerce/"},
+        "content": content_manifest,
+        "site-settings": ["settings"],
+        "plugins": [
+            {"name": "Elementor", "plugin": "elementor/elementor.php",
+             "pluginUri": "https://wordpress.org/plugins/elementor/"},
+            {"name": "WooCommerce", "plugin": "woocommerce/woocommerce.php",
+             "pluginUri": "https://wordpress.org/plugins/woocommerce/"},
         ],
     }
-    with open(os.path.join(BUILD, "elementor.json"), "w", encoding="utf-8") as fh:
+    with open(os.path.join(BUILD, "manifest.json"), "w", encoding="utf-8") as fh:
         json.dump(manifest, fh, ensure_ascii=False, indent=2)
 
-    readme = """CROWNED BY ZOHBUG — ELEMENTOR TEMPLATE KIT
-==========================================
+    readme = """CROWNED BY ZOHBUG — ELEMENTOR WEBSITE KIT
+=========================================
 
-IMPORT (two ways)
-  A) Elementor (free): Templates / Elementor > Tools > Import / Export Kit
-     > Upload the ZIP > start import.
-  B) Envato Elements plugin: Elements > Installed Kits > Upload Kit.
+HOW TO IMPORT (free Elementor, no Envato needed)
+  1. Install + activate Elementor and WooCommerce.
+  2. Activate the Crowned by Zohbug theme + Crowned companion plugin
+     (they register the cbz-* widgets used by every section).
+  3. Elementor > Tools > Import / Export Kit > Start Import.
+  4. Upload this ZIP. Under "What to import" tick Content + Site Settings.
+  5. It creates: Home (set as front page), About, Custom Orders, Contact,
+     Lookbook, Reviews, FAQs — all fully editable in Elementor.
 
-REQUIREMENTS (activate BEFORE importing)
-  - The Crowned by Zohbug theme (registers the cbz-* widgets)
-  - The Crowned by Zohbug Companion plugin (forms + shortcodes + settings)
-  - Elementor (free is fine)
-  - WooCommerce (for the product grid + shop)
-
-WIDGETS USED
-  cbz-hero, cbz-heading, cbz-values, cbz-product-grid, cbz-split,
-  cbz-lookbook, cbz-reviews, cbz-faq, cbz-cta, cbz-newsletter, cbz-contact.
-  All live in the Elementor "Crowned by Zohbug" group and are fully editable.
-
-AFTER IMPORT
-  - Pages appear under Pages; set Home as the front page (Settings > Reading),
-    or run the companion plugin's one-click importer (Crowned > Template Kit).
-  - Product grids pull from your live WooCommerce catalog; run the theme's
-    one-click demo import (Appearance > Crowned by Zohbug) for 10 sample products.
-  - Images are bundled in /images and referenced with {{BASE_URL}}; Elementor
-    rewrites them into your media library on import.
+This kit uses the native Elementor Website Kit format (manifest.json /
+site-settings.json / content/page/*/post.json), the same format Elementor
+itself exports. Product grids pull live WooCommerce products; run the theme's
+one-click demo (Appearance > Crowned by Zohbug) first for sample products.
+Images download from the bundle / public assets into your media library.
 """
     with open(os.path.join(BUILD, "README.txt"), "w", encoding="utf-8") as fh:
         fh.write(readme)
 
-    # zip
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     if os.path.exists(OUT):
         os.remove(OUT)
@@ -393,8 +359,8 @@ AFTER IMPORT
                 full = os.path.join(dirpath, n)
                 arc = os.path.relpath(full, BUILD)
                 z.write(full, arc)
-    print("Kit built:", OUT)
-    print("Pages:", len(PAGES), "| images bundled:", len(imported))
+    print("Native kit built:", OUT)
+    print("Pages:", len(PAGES))
 
 if __name__ == "__main__":
     main()
