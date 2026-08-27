@@ -1,0 +1,20 @@
+/*
+Theme Name: Crowned by Zohbug
+Theme URI: https://www.crownedbyzohbug.com/
+Author: Crowned by Zohbug
+Author URI: https://www.crownedbyzohbug.com/
+Description: A luxury e-commerce WordPress theme for Crowned by Zohbug — premium human hair wigs. Dark, gold-accented design built as a template kit for Elementor + WooCommerce. Every Queen Deserves a Crown.
+Version: 1.0.0
+Requires at least: 6.0
+Tested up to: 6.7
+Requires PHP: 7.4
+License: GNU General Public License v2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: crowned-by-zohbug
+Tags: e-commerce, dark, luxury, custom-colors, custom-logo, custom-menu, featured-images, threaded-comments, translation-ready
+*/
+
+/*
+ * The full design system lives in /assets/css. This file only contains the
+ * theme header and a minimal fallback. Styles are enqueued in functions.php.
+ */

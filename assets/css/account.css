@@ -1,0 +1,137 @@
+/* ==========================================================================
+   Crowned by Zohbug — Account pages
+   Dashboard, orders, addresses, wishlist page.
+   (Auth layout lives in navigation.css)
+   ========================================================================== */
+
+.account-page { padding-block: clamp(2.5rem, 6vw, 4.5rem); }
+.account-title {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: var(--space-2xl);
+}
+.account-title h1 { font-size: clamp(1.6rem, 3vw, 2.2rem); }
+.account-title p { font-size: var(--fs-sm); color: var(--text-low); }
+
+.stat-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; }
+.stat-card {
+  background: var(--surface-1);
+  border: 1px solid var(--line-soft);
+  border-radius: var(--radius-md);
+  padding: 1.2rem 1.3rem;
+}
+.stat-card__label {
+  font-size: .66rem;
+  font-weight: 700;
+  letter-spacing: .22em;
+  text-transform: uppercase;
+  color: var(--text-low);
+  margin-bottom: .5rem;
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+}
+.stat-card__label svg { width: 14px; height: 14px; color: var(--color-gold-500); }
+.stat-card__value { font-family: var(--font-heading); font-size: 1.6rem; color: var(--text-high); line-height: 1.1; }
+.stat-card__hint { font-size: .72rem; color: var(--text-low); margin-top: .3rem; }
+
+/* Orders */
+.order-card {
+  background: var(--surface-1);
+  border: 1px solid var(--line-soft);
+  border-radius: var(--radius-md);
+  padding: 1.3rem 1.4rem;
+  display: grid;
+  gap: 1rem;
+}
+.order-card + .order-card { margin-top: 1rem; }
+.order-card__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .9rem 1.4rem;
+  justify-content: space-between;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--line-soft);
+}
+.order-card__ref { font-weight: 700; letter-spacing: .14em; color: var(--color-gold-400); font-size: .85rem; }
+.order-card__date { font-size: .76rem; color: var(--text-low); }
+.order-card__thumbs { display: flex; gap: .5rem; }
+.order-card__thumbs img {
+  width: 52px; height: 64px;
+  object-fit: cover;
+  border-radius: 4px;
+  border: 1px solid var(--line-soft);
+}
+.order-card__foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: .8rem;
+  font-size: var(--fs-sm);
+}
+
+/* Addresses */
+.address-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.1rem; }
+.address-card {
+  background: var(--surface-1);
+  border: 1px solid var(--line-soft);
+  border-radius: var(--radius-md);
+  padding: 1.4rem;
+}
+.address-card.is-default { border-color: var(--line-gold-strong); }
+.address-card__head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: .8rem;
+}
+.address-card__head h3 { font-size: 1.02rem; display: flex; align-items: center; gap: .55rem; }
+.address-card__head svg { width: 16px; height: 16px; color: var(--color-gold-500); }
+.address-card address { font-style: normal; font-size: .84rem; color: var(--text-med); line-height: 1.8; }
+.address-card__actions { display: flex; gap: 1rem; margin-top: 1rem; font-size: .72rem; letter-spacing: .1em; text-transform: uppercase; }
+.address-card__actions button { color: var(--text-low); text-decoration: underline; text-underline-offset: .25em; }
+.address-card__actions button:hover { color: var(--color-gold-400); }
+.address-add {
+  display: grid;
+  place-items: center;
+  gap: .6rem;
+  min-height: 160px;
+  border: 1.5px dashed var(--line-gold-strong);
+  border-radius: var(--radius-md);
+  color: var(--color-gold-400);
+  font-size: .78rem;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+  font-weight: 600;
+}
+.address-add svg { width: 22px; height: 22px; }
+.address-add:hover { background: rgba(214,168,79,.06); }
+
+/* Wishlist page reuses .product-grid */
+.wishlist-move {
+  display: inline-flex;
+  align-items: center;
+  gap: .45rem;
+  font-size: .7rem;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--color-gold-400);
+  margin-top: .5rem;
+}
+.wishlist-move svg { width: 13px; height: 13px; }
+.wishlist-move:hover { color: var(--color-white); }
+
+/* Profile */
+.profile-grid { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(1.5rem, 4vw, 2.5rem); align-items: start; }
+.form-card {
+  background: var(--surface-1);
+  border: 1px solid var(--line-soft);
+  border-radius: var(--radius-md);
+  padding: 1.6rem;
+}
+.form-card h2 { font-size: 1.15rem; margin-bottom: 1.3rem; padding-bottom: 1rem; border-bottom: 1px solid var(--line-soft); }

@@ -1,0 +1,65 @@
+/* ==========================================================================
+   Crowned by Zohbug — Modern reset
+   ========================================================================== */
+
+*, *::before, *::after { box-sizing: border-box; }
+
+* { margin: 0; }
+
+html {
+  -webkit-text-size-adjust: 100%;
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100svh;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+img, picture, svg, video, canvas { display: block; max-width: 100%; }
+
+img { height: auto; }
+
+input, button, textarea, select { font: inherit; color: inherit; }
+
+button { background: none; border: 0; cursor: pointer; }
+
+ul[role="list"], ol[role="list"], nav ul { list-style: none; padding: 0; }
+
+a { color: inherit; }
+
+p a, li a { text-decoration: underline; text-underline-offset: .2em; }
+
+table { border-collapse: collapse; }
+
+dialog { padding: 0; }
+
+:target { scroll-margin-top: calc(var(--header-h) + 1.5rem); }
+
+::selection { background: var(--color-secondary-500); color: var(--color-white); }
+
+:focus-visible {
+  outline: 2px solid var(--color-gold-500);
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+:focus:not(:focus-visible) { outline: none; }
+
+/* Thin, brand-toned scrollbars where supported */
+@supports selector(::-webkit-scrollbar) {
+  ::-webkit-scrollbar { width: 10px; height: 10px; }
+  ::-webkit-scrollbar-track { background: #0A0507; }
+  ::-webkit-scrollbar-thumb { background: #3A2228; border-radius: 8px; }
+  ::-webkit-scrollbar-thumb:hover { background: var(--color-gold-700); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+  }
+}

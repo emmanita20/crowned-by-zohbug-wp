@@ -1,0 +1,138 @@
+/* ==========================================================================
+   Crowned by Zohbug — Typography
+   Fonts are self-hosted (assets/fonts) for performance & privacy.
+   ========================================================================== */
+
+@font-face {
+  font-family: "Playfair Display";
+  src: url("../assets/fonts/PlayfairDisplay-500.woff2") format("woff2");
+  font-weight: 500; font-style: normal; font-display: swap;
+}
+@font-face {
+  font-family: "Playfair Display";
+  src: url("../assets/fonts/PlayfairDisplay-600.woff2") format("woff2");
+  font-weight: 600; font-style: normal; font-display: swap;
+}
+@font-face {
+  font-family: "Playfair Display";
+  src: url("../assets/fonts/PlayfairDisplay-700.woff2") format("woff2");
+  font-weight: 700; font-style: normal; font-display: swap;
+}
+@font-face {
+  font-family: "Playfair Display";
+  src: url("../assets/fonts/PlayfairDisplay-800.woff2") format("woff2");
+  font-weight: 800; font-style: normal; font-display: swap;
+}
+@font-face {
+  font-family: "Playfair Display";
+  src: url("../assets/fonts/PlayfairDisplay-500i.woff2") format("woff2");
+  font-weight: 500; font-style: italic; font-display: swap;
+}
+@font-face {
+  font-family: "Playfair Display";
+  src: url("../assets/fonts/PlayfairDisplay-600i.woff2") format("woff2");
+  font-weight: 600; font-style: italic; font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("../assets/fonts/Montserrat-400.woff2") format("woff2");
+  font-weight: 400; font-style: normal; font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("../assets/fonts/Montserrat-500.woff2") format("woff2");
+  font-weight: 500; font-style: normal; font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("../assets/fonts/Montserrat-600.woff2") format("woff2");
+  font-weight: 600; font-style: normal; font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("../assets/fonts/Montserrat-700.woff2") format("woff2");
+  font-weight: 700; font-style: normal; font-display: swap;
+}
+@font-face {
+  font-family: "Great Vibes";
+  src: url("../assets/fonts/GreatVibes-400.woff2") format("woff2");
+  font-weight: 400; font-style: normal; font-display: swap;
+}
+
+html { font-size: 100%; }
+
+body {
+  font-family: var(--font-body);
+  font-size: var(--fs-body);
+  font-weight: 400;
+  line-height: 1.7;
+  letter-spacing: .01em;
+}
+
+h1, h2, h3, h4, h5, h6,
+.font-heading {
+  font-family: var(--font-heading);
+  font-weight: 600;
+  line-height: 1.12;
+  letter-spacing: .005em;
+  color: var(--text-high);
+  text-wrap: balance;
+}
+
+h1 { font-size: var(--fs-h1); }
+h2 { font-size: var(--fs-h2); }
+h3 { font-size: var(--fs-h3); }
+h4 { font-size: var(--fs-h4); font-weight: 600; }
+h5, h6 { font-size: 1rem; }
+
+.font-display { font-size: var(--fs-display); font-weight: 700; line-height: 1.04; }
+.font-script  { font-family: var(--font-script); font-weight: 400; letter-spacing: .01em; }
+
+.lede {
+  font-size: var(--fs-lead);
+  line-height: 1.75;
+  color: var(--text-med);
+  max-width: 62ch;
+}
+
+small, .text-sm { font-size: var(--fs-sm); }
+.text-xs { font-size: var(--fs-xs); }
+
+/* Gold uppercase micro-label used above headings */
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: .65rem;
+  font-family: var(--font-body);
+  font-size: var(--fs-label);
+  font-weight: 600;
+  letter-spacing: .38em;
+  text-transform: uppercase;
+  color: var(--color-gold-500);
+  margin-bottom: var(--space-md);
+}
+.eyebrow::before,
+.eyebrow.centered::after {
+  content: "";
+  width: 26px;
+  height: 1px;
+  background: var(--line-gold-strong);
+}
+.eyebrow--plain::before, .eyebrow--plain::after { display: none; }
+
+.script-accent {
+  font-family: var(--font-script);
+  color: var(--color-secondary-500);
+  font-size: 1.28em;
+  line-height: .4;
+  padding-right: .25em;
+}
+
+.ink-section h1, .ink-section h2, .ink-section h3, .ink-section h4 { color: var(--ink); }
+.ink-section .lede, .ink-section p { color: var(--ink-med); }
+
+em.gold { color: var(--color-gold-400); font-style: italic; }
+
+strong, b { font-weight: 600; }
+
+abbr[title] { text-decoration: none; }

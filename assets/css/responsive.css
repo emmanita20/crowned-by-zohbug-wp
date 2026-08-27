@@ -1,0 +1,113 @@
+/* ==========================================================================
+   Crowned by Zohbug — Responsive
+   Breakpoints: 1200 / 1100 / 900 / 768 / 560
+   ========================================================================== */
+
+/* ── ≤ 1200px ───────────────────────────────────────────────────────────── */
+@media (max-width: 1200px) {
+  .header-cta { display: none; }
+  .nav-list { gap: 1.1rem; }
+  .product-grid--4 { grid-template-columns: repeat(3, 1fr); }
+  .social-grid { grid-template-columns: repeat(4, 1fr); }
+}
+
+/* ── ≤ 1100px ───────────────────────────────────────────────────────────── */
+@media (max-width: 1100px) {
+  .nav { display: none; }
+  .icon-btn--menu { display: inline-grid; }
+
+  .split { grid-template-columns: 1fr; }
+  .split--reverse .split__media { order: 0; }
+  .split__media--frame::before, .split--reverse .split__media--frame::before { inset: -12px 12px 12px -12px; }
+
+  .shop-layout { grid-template-columns: 1fr; }
+  .shop-sidebar { display: none; }
+  .filter-toggle { display: inline-flex; }
+
+  .pdp { grid-template-columns: 1fr; }
+  .pdp__gallery { position: static; }
+  .pdp__main { aspect-ratio: 4/4.4; }
+
+  .cart-layout, .checkout-layout { grid-template-columns: 1fr; }
+  .summary-card { position: static; }
+
+  .account-layout { grid-template-columns: 1fr; }
+  .account-nav { position: static; }
+  .account-nav ul { display: flex; flex-wrap: wrap; gap: .25rem; }
+
+  .auth-wrap { grid-template-columns: 1fr; }
+  .auth-side { display: none; }
+  .auth-main { padding-block: clamp(2.5rem, 7vw, 4.5rem); }
+
+  .footer-top { grid-template-columns: 1fr 1fr; row-gap: 2.5rem; }
+  .footer-brand { grid-column: 1 / -1; }
+
+  .masonry { columns: 2; }
+
+  .admin-shell { grid-template-columns: 1fr; }
+  .admin-sidebar {
+    position: fixed;
+    inset: 0 auto 0 0;
+    width: min(290px, 86vw);
+    transform: translateX(-102%);
+    transition: transform var(--transition-normal) var(--ease-out);
+    box-shadow: var(--shadow-lg);
+  }
+  .admin-sidebar.is-open { transform: none; }
+  .admin-menu-btn { display: inline-grid; }
+
+  .a-stats { grid-template-columns: repeat(2, 1fr); }
+  .a-panels { grid-template-columns: 1fr; }
+  .settings-grid { grid-template-columns: 1fr; }
+}
+
+/* ── ≤ 900px ────────────────────────────────────────────────────────────── */
+@media (max-width: 900px) {
+  :root { --header-h: 68px; }
+
+  .product-grid { grid-template-columns: repeat(2, 1fr); }
+  .product-grid--4 { grid-template-columns: repeat(2, 1fr); }
+  .value-grid { grid-template-columns: 1fr; max-width: 460px; margin-inline: auto; }
+  .stat-grid { grid-template-columns: repeat(2, 1fr); }
+  .profile-grid { grid-template-columns: 1fr; }
+  .qv { grid-template-columns: 1fr; }
+  .qv img { max-height: 300px; width: auto; margin-inline: auto; }
+
+  .hero__media img { object-position: 74% 22%; }
+  .hero__frame { display: none; }
+
+  .product-card__quick { transform: none; }   /* touch: always visible */
+  .product-card__quick .btn { padding-block: .55rem; font-size: .62rem; }
+}
+
+/* ── ≤ 768px ────────────────────────────────────────────────────────────── */
+@media (max-width: 768px) {
+  .form-row { grid-template-columns: 1fr; }
+  .newsletter__form { flex-direction: column; }
+  .steps__list { gap: .35rem; }
+  .step-ind { padding: .45rem .7rem; font-size: .6rem; }
+  .step-ind span.lbl { display: none; }
+  .step-actions { flex-direction: column-reverse; align-items: stretch; text-align: center; }
+  .cart-line { grid-template-columns: 76px 1fr; }
+  .cart-line img { width: 76px; height: 95px; }
+  .cart-line__right { grid-column: 2; grid-auto-flow: column; justify-items: start; align-items: center; }
+  .masonry { columns: 2; column-gap: .6rem; }
+  .address-grid { grid-template-columns: 1fr; }
+  .a-review-card { grid-template-columns: 1fr; }
+  .a-review-card__actions { flex-direction: row; }
+}
+
+/* ── ≤ 560px ────────────────────────────────────────────────────────────── */
+@media (max-width: 560px) {
+  .logo-word { display: none; }           /* crest-only lockup on small screens */
+  .product-grid, .product-grid--4 { grid-template-columns: repeat(2, 1fr); gap: .7rem; }
+  .product-card__body { padding: .8rem .85rem 1rem; }
+  .product-card__name { font-size: .95rem; }
+  .footer-bottom { justify-content: center; text-align: center; }
+  .social-grid { grid-template-columns: repeat(2, 1fr); }
+  .pdp__thumbs { grid-template-columns: repeat(4, 1fr); }
+  .demo-row { grid-template-columns: 1fr; }
+  .toast-root { left: 1rem; right: 1rem; }
+  .drawer { width: 100vw; }
+  .hero__actions .btn { width: 100%; }
+}
